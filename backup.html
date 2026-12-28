@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
@@ -8,88 +8,90 @@
 
    <!-- Title & Favicon -->
    <title>Tour Booking | Tourly - Tour & Travel Booking HTML Template</title>
-   <link rel="shortcut icon" href="./assets/favicon-CkRwJBWz.ico" type="image/x-icon">
-  <script type="module" crossorigin src="./assets/main-DFIDqRNq.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/main-C1kenaJz.css">
+   <link rel="shortcut icon" href="./assets/images/favicon-CkRwJBWz.ico" type="image/x-icon">
+  <script type="module" crossorigin src="./assets/js/main.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
 
 <body>
    <!-- ====== Preloader ====== -->
    <div class="preloader" id="preloader">
-      <div class="spinner-grow" role="status">
-         <span class="visually-hidden">Loading...</span>
+      <div class="loader-ring" role="status">
+         <span class="sr-only">Loading...</span>
       </div>
    </div>
 
    <!-- ====== Popup Video Container ====== -->
    <div id="videoPopup" class="video-popup-iframe">
       <div class="video-content">
-         <span class="close-btn" id="videoCloseButton"><i class="ti ti-x"></i></span>
-         <div class="ratio ratio-16x9">
+         <span class="close-btn" id="videoCloseButton"><i class="fa-solid fa-xmark"></i></span>
+         <div class="aspect-video">
             <iframe id="videoFrame" allowfullscreen></iframe>
          </div>
       </div>
    </div>
 
    <!-- ====== Right Side Offcanvas ====== -->
-   <div class="offcanvas offcanvas-end right-side-tourly-offcanvas shadow-lg" tabindex="-1" id="sideMenuOffcanvas">
+   <div class="right-side-tourly-offcanvas shadow-[0_1rem_3rem_#2f5bea2d]" tabindex="-1" id="sideMenuOffcanvas">
       <!-- Offcanvas Header -->
-      <div class="offcanvas-header">
+      <div class="flex items-center">
          <div>
             <img src="data:image/png;base64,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" alt="">
          </div>
-         <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+         <button type="button" class="appearance-none !p-0 w-10 h-10 text-2xl text-[var(--heading)] border border-[var(--border)] transition-[var(--transition)] focus:shadow-none bg-transparent cursor-pointer" data-panel-close aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
       </div>
 
       <!-- Offcanvas Body -->
-      <div class="offcanvas-body">
-         <div class="container-fluid">
-            <div class="d-flex flex-column gap-5 mb-5">
+      <div class="flex-[1_1_auto] overflow-y-auto">
+         <div class="w-full !px-3">
+            <div class="flex flex-col gap-12 !mb-12">
                <!-- Single Item -->
-               <div class="about-card-sm d-flex align-items-center gap-3">
+               <div class="about-card-sm flex items-center gap-3">
                   <div class="icon">
-                     <i class="ti ti-shield-half"></i>
+                     <i class="fa-solid fa-shield-halved"></i>
                   </div>
                   <div>
-                     <h4>Safety First Always</h4>
-                     <p class="mb-0">We believe in the power of travel As avid explorer.</p>
+                     <h4 class="text-[var(--heading)] font-semibold leading-[1.3] tracking-[-0.5px]">Safety First Always</h4>
+                     <p class="!mb-0">We believe in the power of travel As avid explorer.</p>
                   </div>
                </div>
 
                <!-- Single Item -->
-               <div class="about-card-sm d-flex align-items-center gap-3">
+               <div class="about-card-sm flex items-center gap-3">
                   <div class="icon">
-                     <i class="ti ti-world-star"></i>
+                     <i class="fa-solid fa-earth-americas"></i>
                   </div>
                   <div>
-                     <h4>Experience the World</h4>
-                     <p class="mb-0">We believe in the power of travel As avid explorer.</p>
+                     <h4 class="text-[var(--heading)] font-semibold leading-[1.3] tracking-[-0.5px]">Experience the World</h4>
+                     <p class="!mb-0">We believe in the power of travel As avid explorer.</p>
                   </div>
                </div>
 
                <!-- Single Item -->
-               <div class="about-card-sm d-flex align-items-center gap-3">
+               <div class="about-card-sm flex items-center gap-3">
                   <div class="icon">
-                     <i class="ti ti-capture"></i>
+                     <i class="fa-solid fa-bullseye"></i>
                   </div>
                   <div>
-                     <h4>Excellence in Service</h4>
-                     <p class="mb-0">We believe in the power of travel As avid explorer.</p>
+                     <h4 class="text-[var(--heading)] font-semibold leading-[1.3] tracking-[-0.5px]">Excellence in Service</h4>
+                     <p class="!mb-0">We believe in the power of travel As avid explorer.</p>
                   </div>
                </div>
 
                <!-- Single Item -->
-               <div class="about-card-sm d-flex align-items-center gap-3">
+               <div class="about-card-sm flex items-center gap-3">
                   <div class="icon">
-                     <i class="ti ti-user"></i>
+                     <i class="fa-solid fa-user"></i>
                   </div>
                   <div>
-                     <h4>Friendly Guider</h4>
-                     <p class="mb-0">We believe in the power of travel As avid explorer.</p>
+                     <h4 class="text-[var(--heading)] font-semibold leading-[1.3] tracking-[-0.5px]">Friendly Guider</h4>
+                     <p class="!mb-0">We believe in the power of travel As avid explorer.</p>
                   </div>
                </div>
 
-               <a href="about-us.html" class="btn btn-primary">Book Now <i class="icon-arrow-right"></i></a>
+               <a href="about-us.html" class="button button-primary">Book Now <i class="fa-solid fa-arrow-right"></i></a>
             </div>
          </div>
       </div>
@@ -100,38 +102,38 @@
 
    <!-- ====== Search Form Popup ====== -->
    <div class="search-form-popup">
-      <h2 class="mb-5 display-6 fw-bold text-white">How can I help you, Today?</h2>
+      <h2 class="!mb-12 text-[2.5rem] font-bold text-white leading-[1.3] tracking-[-1px]">How can I help you, Today?</h2>
       <button type="button" class="close-btn" id="searchClose" aria-label="Close">
-         <i class="ti ti-x"></i>
+         <i class="fa-solid fa-xmark"></i>
       </button>
       <form class="search-form">
-         <input type="search" class="form-control" placeholder="Search...">
-         <button type="submit" class="btn btn-primary d-none"><i class="ti ti-search"></i></button>
+         <input type="search" class="w-full h-12 xl:h-16 rounded-none border-0 border-b border-white bg-transparent !px-6 !py-[17px] text-base xl:text-lg font-semibold text-center text-white placeholder:text-white/70 focus:shadow-none" placeholder="Search...">
+         <button type="submit" class="button button-primary hidden"><i class="fa-solid fa-magnifying-glass"></i></button>
       </form>
    </div>
 
    <!-- ====== Header Area ====== -->
    <header class="header-area style-three">
-      <div class="container-fluid">
-         <nav class="navbar navbar-expand-xl">
+      <div class="w-full !px-3">
+         <nav class="navbar flex flex-wrap items-center justify-between">
             <!-- Navbar Brand -->
             <a class="navbar-brand" href="index-1.html">
                <img src="data:image/png;base64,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" alt="">
             </a>
 
             <!-- Navbar Toggler -->
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#touriaNav"
+            <button class="appearance-none !p-0 w-10 h-10 text-2xl text-[var(--heading)] border border-[var(--border)] transition-[var(--transition)] focus:shadow-none bg-transparent rounded-md cursor-pointer navbar-toggler" type="button" data-nav-toggle="#touriaNav"
                aria-controls="touriaNav" aria-expanded="false" aria-label="Toggle navigation">
-               <i class="ti ti-menu-deep"></i>
+               <i class="fa-solid fa-bars-staggered"></i>
             </button>
 
             <!-- Navbar Nav -->
-            <div class="collapse justify-content-xl-end navbar-collapse" id="touriaNav">
-               <ul class="navbar-nav align-items-xl-center navbar-nav-scroll">
+            <div class="navbar-collapse xl:justify-end" id="touriaNav">
+               <ul class="flex flex-col !my-2 !p-0 list-none min-[1200px]:flex-row xl:items-center max-h-[50vh] overflow-y-auto min-[1200px]:max-h-none min-[1200px]:overflow-visible navbar-nav">
                   <li class="tourly-dd">
-                     <a href="#">Home <i class="ti ti-chevron-down"></i></a>
-                     <ul class="tourly-dd-menu tourly-megamenu row g-0">
-                        <li class="tourly-dd-item col-12 col-xl-6">
+                     <a href="#">Home <i class="fa-solid fa-chevron-down"></i></a>
+                     <ul class="tourly-dd-menu tourly-megamenu grid grid-cols-12 gap-0">
+                        <li class="tourly-dd-item col-span-12 xl:col-span-6">
                            <ul>
                               <li><a href="index-1.html">Tour Booking</a></li>
                               <li><a href="index-2.html">Air Booking</a></li>
@@ -144,7 +146,7 @@
                               <li><a href="index-9.html">Education Tour</a></li>
                            </ul>
                         </li>
-                        <li class="tourly-dd-item col-12 col-xl-6">
+                        <li class="tourly-dd-item col-span-12 xl:col-span-6">
                            <ul>
                               <li><a href="index-10.html">Cruise Trip</a></li>
                               <li><a href="index-11.html">Holiday Package</a></li>
@@ -160,7 +162,7 @@
                      </ul>
                   </li>
                   <li class="tourly-dd">
-                     <a href="#">Destinations <i class="ti ti-chevron-down"></i></a>
+                     <a href="#">Destinations <i class="fa-solid fa-chevron-down"></i></a>
                      <ul class="tourly-dd-menu">
                         <li><a href="destination.html">Destination 1</a></li>
                         <li><a href="destination-two.html">Destination 2</a></li>
@@ -171,9 +173,9 @@
                      </ul>
                   </li>
                   <li class="tourly-dd">
-                     <a href="#">Pages <i class="ti ti-chevron-down"></i></a>
-                     <ul class="tourly-dd-menu tourly-megamenu megamenu-lg row g-0">
-                        <li class="tourly-dd-item col-12 col-xl-4">
+                     <a href="#">Pages <i class="fa-solid fa-chevron-down"></i></a>
+                     <ul class="tourly-dd-menu tourly-megamenu megamenu-lg grid grid-cols-12 gap-0">
+                        <li class="tourly-dd-item col-span-12 xl:col-span-4">
                            <ul>
                               <li><a href="about-us.html">About Us 1</a></li>
                               <li><a href="about-us-two.html">About Us 2</a></li>
@@ -188,7 +190,7 @@
                               <li><a href="guider.html">Guider 1</a></li>
                            </ul>
                         </li>
-                        <li class="tourly-dd-item col-12 col-xl-4">
+                        <li class="tourly-dd-item col-span-12 xl:col-span-4">
                            <ul>
                               <li><a href="guider-two.html">Guider 2</a></li>
                               <li><a href="guider-details.html">Guider Details</a></li>
@@ -203,7 +205,7 @@
                               <li><a href="405.html">405</a></li>
                            </ul>
                         </li>
-                        <li class="tourly-dd-item col-12 col-xl-4">
+                        <li class="tourly-dd-item col-span-12 xl:col-span-4">
                            <ul>
                               <li><a href="pricing-plan.html">Pricing Plan</a></li>
                               <li><a href="privacy-policy.html">Privacy Policy</a></li>
@@ -221,7 +223,7 @@
                      </ul>
                   </li>
                   <li class="tourly-dd">
-                     <a href="#">Blog <i class="ti ti-chevron-down"></i></a>
+                     <a href="#">Blog <i class="fa-solid fa-chevron-down"></i></a>
                      <ul class="tourly-dd-menu">
                         <li><a href="blog-list.html">Blog List</a></li>
                         <li><a href="blog-grid.html">Blog Grid</a></li>
@@ -232,7 +234,7 @@
                      </ul>
                   </li>
                   <li class="tourly-dd">
-                     <a href="#">Contact <i class="ti ti-chevron-down"></i></a>
+                     <a href="#">Contact <i class="fa-solid fa-chevron-down"></i></a>
                      <ul class="tourly-dd-menu">
                         <li><a href="contact.html">Contact 1</a></li>
                         <li><a href="contact-two.html">Contact 2</a></li>
@@ -241,10 +243,10 @@
                </ul>
 
                <!-- Header Navigation -->
-               <div class="header-navigation d-flex flex-wrap align-items-center gap-3 mt-4 mt-xl-0">
+               <div class="header-navigation flex flex-wrap items-center gap-3 !mt-4 xl:!mt-0">
                   <!-- Search Button -->
                   <div class="header-search-btn" id="searchButton">
-                     <button class="btn">
+                     <button class="button">
                         <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
                            <path
                               d="M12.0774 12.0987L14.6441 14.6654M13.8333 7.58203C13.8333 9.23963 13.1748 10.8293 12.0027 12.0014C10.8306 13.1736 9.24085 13.832 7.58325 13.832C5.92565 13.832 4.33594 13.1736 3.16383 12.0014C1.99173 10.8293 1.33325 9.23963 1.33325 7.58203C1.33325 5.92443 1.99173 4.33472 3.16383 3.16261C4.33594 1.99051 5.92565 1.33203 7.58325 1.33203C9.24085 1.33203 10.8306 1.99051 12.0027 3.16261C13.1748 4.33472 13.8333 5.92443 13.8333 7.58203Z"
@@ -254,7 +256,7 @@
                   </div>
 
                   <!-- Offcanvas Icon -->
-                  <div class="offcanvas-icon" data-bs-toggle="offcanvas" data-bs-target="#sideMenuOffcanvas"
+                  <div class="offcanvas-icon" role="button" tabindex="0" data-panel-toggle="#sideMenuOffcanvas"
                      aria-controls="sideMenuOffcanvas">
                      <svg xmlns="http://www.w3.org/2000/svg" width="26" height="18" viewBox="0 0 26 18" fill="none">
                         <path
@@ -264,7 +266,7 @@
                   </div>
 
                   <!-- Get A Quote -->
-                  <a class="btn btn-primary" href="contact.html">Get a Quote <i class="icon-arrow-right"></i></a>
+                  <a class="button button-primary" href="contact.html">Get a Quote <i class="fa-solid fa-arrow-right"></i></a>
                </div>
             </div>
          </nav>
@@ -277,48 +279,48 @@
          <!-- ====== Hero Section ====== -->
          <section class="hero-section bg-dark">
             <!-- Cloud Image -->
-            <div class="cloud-img" style="background-image: url('./assets/cloud-CVaFs_LA.png')"></div>
+            <div class="cloud-img" style="background-image: url('./assets/images/cloud-CVaFs_LA.png')"></div>
 
             <!-- Social Icons -->
-            <div class="social-icons d-none d-sm-flex">
-               <a href="#"><i class="ti ti-brand-facebook"></i></a>
-               <a href="#"><i class="ti ti-brand-x"></i></a>
-               <a href="#"><i class="ti ti-brand-linkedin"></i></a>
-               <a href="#"><i class="ti ti-brand-instagram"></i></a>
+            <div class="social-icons hidden sm:flex">
+               <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+               <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+               <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+               <a href="#"><i class="fa-brands fa-instagram"></i></a>
             </div>
 
             <!-- Background Slider -->
             <div class="swiper background-swiper" id="backgroundSwiper">
-               <div class="swiper-wrapper h-100">
-                  <div class="swiper-slide h-100" style="background-image: url('./assets/1-B8zVT-L4.jpg')">
+               <div class="swiper-wrapper h-full">
+                  <div class="swiper-slide h-full" style="background-image: url('./assets/images/1-B8zVT-L4.jpg')">
                   </div>
-                  <div class="swiper-slide h-100" style="background-image: url('./assets/2-DbtezwY9.jpg')">
+                  <div class="swiper-slide h-full" style="background-image: url('./assets/images/2-DbtezwY9.jpg')">
                   </div>
-                  <div class="swiper-slide h-100" style="background-image: url('./assets/1-B8zVT-L4.jpg')">
+                  <div class="swiper-slide h-full" style="background-image: url('./assets/images/1-B8zVT-L4.jpg')">
                   </div>
-                  <div class="swiper-slide h-100" style="background-image: url('./assets/2-DbtezwY9.jpg')">
+                  <div class="swiper-slide h-full" style="background-image: url('./assets/images/2-DbtezwY9.jpg')">
                   </div>
                </div>
             </div>
 
             <!-- Background Slider Navigation -->
-            <div class="background-slider-nav d-none d-sm-flex">
+            <div class="background-slider-nav hidden sm:flex">
                <div class="background-button-prev">
-                  <i class="icon-arrow-left"></i>
+                  <i class="fa-solid fa-arrow-left"></i>
                </div>
                <div class="background-button-next">
-                  <i class="icon-arrow-right"></i>
+                  <i class="fa-solid fa-arrow-right"></i>
                </div>
             </div>
 
-            <div class="container">
-               <div class="row">
-                  <div class="col-12 col-sm-9 offset-sm-1 col-xl-10 offset-xl-1 offset-xxl-0">
+            <div class="w-full !mx-auto !px-3 max-w-[320px] min-[400px]:max-w-[360px] min-[480px]:max-w-[420px] min-[576px]:max-w-[540px] min-[768px]:max-w-[720px] min-[992px]:max-w-[960px] min-[1200px]:max-w-[1140px] min-[1400px]:max-w-[1320px]">
+               <div class="grid grid-cols-12">
+                  <div class="col-span-12 sm:col-span-9 sm:col-start-2 xl:col-span-10 xl:col-start-2 2xl:col-start-1">
                      <!-- Hero Content -->
                      <div class="hero-content home-one">
-                        <h3 class="ff-montez heading-line text-white" data-delay="0.3">
+                        <h3 class="ff-montez heading-line text-[clamp(24px,3vw,32px)] font-normal text-[var(--primary)] leading-[1.3] tracking-[-1px]" data-delay="0.3">
                            Experience Unmatched Delight With Us.</h3>
-                        <h2 class="text-white mb-4 heading-line" data-delay="0.6">Where
+                        <h2 class="text-white !mb-4 heading-line text-[clamp(28px,5vw,80px)] font-semibold leading-[1.2] tracking-[-2px]" data-delay="0.6">Where
                            Exceptional Memories Begin</h2>
                         <p class="text-white heading-line" data-delay="0.7">Welcome to our
                            Vitour website! We are a professional and reliable tours company
@@ -326,9 +328,9 @@
 
                         <!-- Hero Search Form -->
                         <div class="hero-search-form fadeInUp" data-delay="0.9">
-                           <form class="row align-items-center g-3 g-xxl-2" action="#">
-                              <div class="col-12 col-md-6 col-xxl">
-                                 <div class="search-item d-flex align-items-center gap-3">
+                           <form class="grid grid-cols-12 items-center gap-[30px] 2xl:gap-[30px]" action="#">
+                              <div class="col-span-12 md:col-span-6 2xl:col-span-3">
+                                 <div class="search-item flex items-center gap-3">
                                     <div class="icon">
                                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"
                                           xmlns="http://www.w3.org/2000/svg">
@@ -338,7 +340,7 @@
                                        </svg>
                                     </div>
                                     <div class="form-group">
-                                       <label for="location" class="form-label">Location</label>
+                                       <label for="location" class="inline-block">Location</label>
                                        <select name="location" id="location" class="tourly-select">
                                           <option value="new-york" selected>New York City</option>
                                           <option value="paris">Paris</option>
@@ -394,8 +396,8 @@
                                  </div>
                               </div>
 
-                              <div class="col-12 col-md-6 col-xxl">
-                                 <div class="search-item d-flex align-items-center gap-3">
+                              <div class="col-span-12 md:col-span-6 2xl:col-span-3">
+                                 <div class="search-item flex items-center gap-3">
                                     <div class="icon">
                                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"
                                           xmlns="http://www.w3.org/2000/svg">
@@ -411,19 +413,19 @@
                                           </defs>
                                        </svg>
                                     </div>
-                                    <div class="form-group d-flex align-items-end">
+                                    <div class="form-group flex items-end">
                                        <div>
-                                          <label class="form-label d-block" for="time-range-picker">Time Period</label>
+                                          <label class="block" for="time-range-picker">Time Period</label>
                                           <input type="text" id="time-range-picker" class="time-range-picker"
                                              placeholder="Select date range" readonly>
                                        </div>
-                                       <i class="ti ti-chevron-down me-5"></i>
+                                       <i class="!me-12 fa-solid fa-chevron-down"></i>
                                     </div>
                                  </div>
                               </div>
 
-                              <div class="col-12 col-md-6 col-xxl">
-                                 <div class="search-item d-flex align-items-center gap-3">
+                              <div class="col-span-12 md:col-span-6 2xl:col-span-3">
+                                 <div class="search-item flex items-center gap-3">
                                     <div class="icon">
                                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"
                                           xmlns="http://www.w3.org/2000/svg">
@@ -433,7 +435,7 @@
                                        </svg>
                                     </div>
                                     <div class="form-group">
-                                       <label for="tour-type" class="form-label">Tour Type</label>
+                                       <label for="tour-type" class="inline-block">Tour Type</label>
                                        <select name="tour-type" id="tour-type" class="tourly-select2">
                                           <option value="family-tour" selected>Family Tour</option>
                                           <option value="adventure-tour">Adventure Tour</option>
@@ -443,8 +445,8 @@
                                  </div>
                               </div>
 
-                              <div class="col-12 col-md-6 col-xxl-2">
-                                 <button type="submit" class="btn btn-primary w-100">Search Now</button>
+                              <div class="col-span-12 md:col-span-6 2xl:col-span-2">
+                                 <button type="submit" class="button button-primary w-full">Search Now</button>
                               </div>
                            </form>
                         </div>
@@ -459,10 +461,10 @@
             <!-- Divider -->
             <div class="divider"></div>
 
-            <div class="container">
-               <div class="row g-5 align-items-center">
+            <div class="w-full !mx-auto !px-3 max-w-[320px] min-[400px]:max-w-[360px] min-[480px]:max-w-[420px] min-[576px]:max-w-[540px] min-[768px]:max-w-[720px] min-[992px]:max-w-[960px] min-[1200px]:max-w-[1140px] min-[1400px]:max-w-[1320px]">
+               <div class="grid grid-cols-12 gap-12 items-center">
                   <!-- About Thumbnail -->
-                  <div class="col-12 col-lg-6">
+                  <div class="col-span-12 lg:col-span-6">
                      <div class="about-thumbnail">
                         <!-- Shape -->
                         <div class="shape fadeInUp" data-delay="0.2">
@@ -471,39 +473,39 @@
 
                         <!-- First Image -->
                         <div class="first-img fadeInUp" data-delay="0.4">
-                           <img src="./assets/7-DcK9oCV1.jpg" alt="">
+                           <img src="./assets/images/7-DcK9oCV1.jpg" alt="">
                         </div>
 
                         <!-- Second Image -->
                         <div class="second-img fadeInUp" data-delay="0.6">
-                           <img src="./assets/8-DMtOZO40.jpg" alt="">
+                           <img src="./assets/images/8-DMtOZO40.jpg" alt="">
 
                            <!-- Play Video -->
                            <div class="play-video-btn video-btn" data-video="https://youtu.be/zCSmY_WjvPs">
                               <div class="icon">
-                                 <i class="ti ti-player-play-filled"></i>
+                                 <i class="fa-solid fa-play"></i>
                               </div>
                            </div>
                         </div>
 
                         <!-- Third Image -->
                         <div class="third-img fadeInUp" data-delay="0.8">
-                           <img src="./assets/9-B2MwkIje.jpg" alt="">
+                           <img src="./assets/images/9-B2MwkIje.jpg" alt="">
                         </div>
                      </div>
                   </div>
 
                   <!-- About Content -->
-                  <div class="col-12 col-lg-6">
-                     <div class="about-content ps-md-5">
+                  <div class="col-span-12 lg:col-span-6">
+                     <div class="about-content md:!ps-12">
                         <div class="section-heading">
                            <span class="sub-title">About Us</span>
-                           <h2 class="mb-4">Premier Adventure Travel Company</h2>
+                           <h2 class="!mb-4 text-[clamp(30px,4vw,50px)] leading-[1.2] capitalize text-[var(--heading)] font-semibold tracking-[-1px]">Premier Adventure Travel Company</h2>
                         </div>
 
-                        <div class="d-flex flex-column gap-4 mb-5">
+                        <div class="flex flex-col gap-[30px] !mb-12">
                            <!-- Single Item -->
-                           <div class="about-card-sm d-flex align-items-center gap-3">
+                           <div class="about-card-sm flex items-center gap-3">
                               <div class="icon">
                                  <svg xmlns="http://www.w3.org/2000/svg" width="39" height="40" viewBox="0 0 39 40"
                                     fill="none">
@@ -513,15 +515,15 @@
                                  </svg>
                               </div>
                               <div>
-                                 <h3 class="h4">Exclusive Trip</h3>
-                                 <p class="mb-0">At Express Travel, we believe in the transformative power of travel
+                                 <h3 class="text-[var(--heading)] font-semibold leading-[1.3] tracking-[-0.5px]">Exclusive Trip</h3>
+                                 <p class="!mb-0">At Express Travel, we believe in the transformative power of travel
                                     avid
                                     explorers ourselves.</p>
                               </div>
                            </div>
 
                            <!-- Single Item -->
-                           <div class="about-card-sm d-flex align-items-center gap-3">
+                           <div class="about-card-sm flex items-center gap-3">
                               <div class="icon">
                                  <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40"
                                     fill="none">
@@ -547,8 +549,8 @@
                                  </svg>
                               </div>
                               <div>
-                                 <h3 class="h4">Professional Guide</h3>
-                                 <p class="mb-0">At Express Travel, we believe in the transformative power of travel
+                                 <h3 class="text-[var(--heading)] font-semibold leading-[1.3] tracking-[-0.5px]">Professional Guide</h3>
+                                 <p class="!mb-0">At Express Travel, we believe in the transformative power of travel
                                     avid
                                     explorers ourselves.</p>
                               </div>
@@ -556,8 +558,8 @@
                         </div>
 
                         <!-- Button -->
-                        <a href="about-us.html" class="btn btn-primary">More About Us <i
-                              class="icon-arrow-right"></i></a>
+                        <a href="about-us.html" class="button button-primary">More About Us <i
+                              class="fa-solid fa-arrow-right"></i></a>
                      </div>
                   </div>
                </div>
@@ -570,23 +572,23 @@
          <!-- ====== Featured Destination ====== -->
          <section class="featured-destination bg-secondary">
             <div class="shape">
-               <img src="./assets/shape2-CohIZJQK.png" alt="">
+               <img src="./assets/images/shape2-CohIZJQK.png" alt="">
             </div>
 
             <!-- Divider -->
             <div class="divider"></div>
 
-            <div class="container">
-               <div class="row g-4 g-lg-5 align-items-end">
-                  <div class="col-12 col-sm-6">
+            <div class="w-full !mx-auto !px-3 max-w-[320px] min-[400px]:max-w-[360px] min-[480px]:max-w-[420px] min-[576px]:max-w-[540px] min-[768px]:max-w-[720px] min-[992px]:max-w-[960px] min-[1200px]:max-w-[1140px] min-[1400px]:max-w-[1320px]">
+               <div class="grid grid-cols-12 gap-[30px] lg:gap-12 items-end">
+                  <div class="col-span-12 sm:col-span-6">
                      <div class="section-heading">
                         <span class="sub-title">Popular Destination</span>
-                        <h2 class="mb-0">Featured Destination</h2>
+                        <h2 class="!mb-0 text-[clamp(30px,4vw,50px)] leading-[1.2] capitalize text-[var(--heading)] font-semibold tracking-[-1px]">Featured Destination</h2>
                      </div>
                   </div>
-                  <div class="col-12 col-sm-6 col-lg-4 offset-lg-2">
+                  <div class="col-span-12 sm:col-span-6 lg:col-span-4 lg:col-start-3">
                      <div class="section-heading">
-                        <p class="mb-0">At Express Travel, we believe in the transformative power of travel. As avid
+                        <p class="!mb-0">At Express Travel, we believe in the transformative power of travel. As avid
                            explorers
                            ourselves, we understand the desire to uncover.</p>
                      </div>
@@ -595,54 +597,54 @@
 
                <div class="divider-sm"></div>
 
-               <div class="row g-4 featured-destination-cards">
+               <div class="grid grid-cols-12 gap-[30px] featured-destination-cards">
                   <!-- Featured Destination Card -->
-                  <div class="col-12 col-sm-6 col-lg-4">
+                  <div class="col-span-12 sm:col-span-6 lg:col-span-4">
                      <div class="featured-destination-card fadeInUp" data-delay="0.2">
-                        <img src="./assets/10-CR6vQaeA.jpg" alt="">
+                        <img src="./assets/images/10-CR6vQaeA.jpg" alt="">
 
                         <!-- Overlay Content -->
-                        <div class="overlay-content d-flex flex-wrap gap-4 align-items-end justify-content-between">
+                        <div class="overlay-content flex flex-wrap gap-[30px] items-end justify-between">
                            <div>
-                              <p class="mb-1 text-white">Travel To</p>
-                              <h3 class="mb-0 text-white h4">Manhattan</h3>
+                              <p class="!mb-1 text-white">Travel To</p>
+                              <h3 class="!mb-0 text-white font-semibold leading-[1.3] tracking-[-0.5px]">Manhattan</h3>
                            </div>
                            <!-- Badge -->
-                           <span class="badge bg-primary"><span class="counter">30</span> Tours</span>
+                           <span class="inline-block !px-[.65em] !py-[.35em] text-[.75em] font-bold leading-none text-center whitespace-nowrap align-baseline rounded-md bg-primary badge"><span class="counter">30</span> Tours</span>
                         </div>
                      </div>
                   </div>
 
                   <!-- Featured Destination Card -->
-                  <div class="col-12 col-sm-6 col-lg-4">
+                  <div class="col-span-12 sm:col-span-6 lg:col-span-4">
                      <div class="featured-destination-card fadeInUp" data-delay="0.4">
-                        <img src="./assets/11-BnwEvad1.jpg" alt="">
+                        <img src="./assets/images/11-BnwEvad1.jpg" alt="">
 
                         <!-- Overlay Content -->
-                        <div class="overlay-content d-flex flex-wrap gap-4 align-items-end justify-content-between">
+                        <div class="overlay-content flex flex-wrap gap-[30px] items-end justify-between">
                            <div>
-                              <p class="mb-1 text-white">Travel To</p>
-                              <h3 class="mb-0 text-white h4">Pearland</h3>
+                              <p class="!mb-1 text-white">Travel To</p>
+                              <h3 class="!mb-0 text-white font-semibold leading-[1.3] tracking-[-0.5px]">Pearland</h3>
                            </div>
                            <!-- Badge -->
-                           <span class="badge bg-primary"><span class="counter">40</span> Tours</span>
+                           <span class="inline-block !px-[.65em] !py-[.35em] text-[.75em] font-bold leading-none text-center whitespace-nowrap align-baseline rounded-md bg-primary badge"><span class="counter">40</span> Tours</span>
                         </div>
                      </div>
                   </div>
 
                   <!-- Featured Destination Card -->
-                  <div class="col-12 col-sm-6 col-lg-4">
+                  <div class="col-span-12 sm:col-span-6 lg:col-span-4">
                      <div class="featured-destination-card fadeInUp" data-delay="0.6">
-                        <img src="./assets/12-CKcSf9Tw.jpg" alt="">
+                        <img src="./assets/images/12-CKcSf9Tw.jpg" alt="">
 
                         <!-- Overlay Content -->
-                        <div class="overlay-content d-flex flex-wrap gap-4 align-items-end justify-content-between">
+                        <div class="overlay-content flex flex-wrap gap-[30px] items-end justify-between">
                            <div>
-                              <p class="mb-1 text-white">Travel To</p>
-                              <h3 class="mb-0 text-white h4">New York</h3>
+                              <p class="!mb-1 text-white">Travel To</p>
+                              <h3 class="!mb-0 text-white font-semibold leading-[1.3] tracking-[-0.5px]">New York</h3>
                            </div>
                            <!-- Badge -->
-                           <span class="badge bg-primary"><span class="counter">25</span> Tours</span>
+                           <span class="inline-block !px-[.65em] !py-[.35em] text-[.75em] font-bold leading-none text-center whitespace-nowrap align-baseline rounded-md bg-primary badge"><span class="counter">25</span> Tours</span>
                         </div>
                      </div>
                   </div>
@@ -658,102 +660,102 @@
          <section class="trip-section">
             <!-- Trolley -->
             <div class="trolley-img" data-speed="0.8">
-               <img src="./assets/trolley-DAFgW4x2.svg" alt="">
+               <img src="./assets/images/trolley-DAFgW4x2.svg" alt="">
             </div>
 
             <!-- Plane -->
             <div class="plane-img" data-speed="0.8">
-               <img src="./assets/plane-DxAuZ-f9.svg" alt="">
+               <img src="./assets/images/plane-DxAuZ-f9.svg" alt="">
             </div>
 
             <!-- Divider -->
             <div class="divider"></div>
 
-            <div class="container">
-               <div class="row justify-content-center">
-                  <div class="col-12 col-lg-8">
+            <div class="w-full !mx-auto !px-3 max-w-[320px] min-[400px]:max-w-[360px] min-[480px]:max-w-[420px] min-[576px]:max-w-[540px] min-[768px]:max-w-[720px] min-[992px]:max-w-[960px] min-[1200px]:max-w-[1140px] min-[1400px]:max-w-[1320px]">
+               <div class="grid grid-cols-12 justify-center">
+                  <div class="col-span-12 lg:col-span-8">
                      <!-- Section Heading -->
                      <div class="section-heading text-center">
                         <span class="sub-title">Explore The World</span>
-                        <h2 class="mb-0">Awesome Trip with us</h2>
+                        <h2 class="!mb-0 text-[clamp(30px,4vw,50px)] leading-[1.2] capitalize text-[var(--heading)] font-semibold tracking-[-1px]">Awesome Trip with us</h2>
                      </div>
                   </div>
                </div>
 
                <div class="divider-sm"></div>
 
-               <div class="row g-4">
+               <div class="grid grid-cols-12 gap-[30px]">
                   <!-- Trip Card -->
-                  <div class="col-12 col-md-6 col-lg-4">
+                  <div class="col-span-12 md:col-span-6 lg:col-span-4">
                      <div class="trip-card fadeInUp" data-delay="0.2">
-                        <img src="./assets/13-DRmRqY3F.jpg" alt="">
+                        <img src="./assets/images/13-DRmRqY3F.jpg" alt="">
                         <!-- Trip Body -->
                         <div class="trip-body">
-                           <p class="mb-4 h4 trip-title">Experience The Incredible India With Travolo</p>
+                           <p class="!mb-4 trip-title text-[var(--heading)] font-semibold leading-[1.3] tracking-[-0.5px]">Experience The Incredible India With Travolo</p>
                            <!-- Trip Meta -->
-                           <div class="trip-meta d-flex align-items-center justify-content-between gap-3 gap-xxl-4">
-                              <ul class="list-unstyled d-flex flex-column gap-3">
-                                 <li><i class="ti ti-map-pin-filled"></i> Bhutan, India</li>
-                                 <li><i class="ti ti-clock"></i> 6 Days - 2 Nights</li>
+                           <div class="trip-meta flex items-center justify-between gap-3 2xl:gap-6">
+                              <ul class="list-none flex flex-col gap-3">
+                                 <li><i class="fa-solid fa-location-dot"></i> Bhutan, India</li>
+                                 <li><i class="fa-solid fa-clock"></i> 6 Days - 2 Nights</li>
                               </ul>
                               <div class="line"></div>
-                              <div class="text-end">
-                                 <span class="badge bg-primary mb-2">50% Off</span>
-                                 <h2 class="mb-0 trip-price">$450<span>$650</span></h2>
+                              <div class="text-right">
+                                 <span class="inline-block !px-[.65em] !py-[.35em] text-[.75em] font-bold leading-none text-center whitespace-nowrap align-baseline rounded-md bg-primary !mb-2 badge">50% Off</span>
+                                 <h2 class="!mb-0 trip-price text-[var(--heading)] font-semibold leading-[1.3] tracking-[-1px]">$450<span>$650</span></h2>
                               </div>
                            </div>
                            <!-- Button -->
-                           <a href="#" class="btn btn-light w-100">Book Now</a>
+                           <a href="#" class="button button-light w-full">Book Now</a>
                         </div>
                      </div>
                   </div>
 
                   <!-- Trip Card -->
-                  <div class="col-12 col-md-6 col-lg-4">
+                  <div class="col-span-12 md:col-span-6 lg:col-span-4">
                      <div class="trip-card fadeInUp" data-delay="0.4">
-                        <img src="./assets/14-eLYQxSCF.jpg" alt="">
+                        <img src="./assets/images/14-eLYQxSCF.jpg" alt="">
                         <!-- Trip Body -->
                         <div class="trip-body">
-                           <p class="mb-4 h4 trip-title">Discover Our Luxury Tour Thailand & Vietnam</p>
+                           <p class="!mb-4 trip-title text-[var(--heading)] font-semibold leading-[1.3] tracking-[-0.5px]">Discover Our Luxury Tour Thailand & Vietnam</p>
                            <!-- Trip Meta -->
-                           <div class="trip-meta d-flex align-items-center justify-content-between gap-3 gap-xxl-4">
-                              <ul class="list-unstyled d-flex flex-column gap-3">
-                                 <li><i class="ti ti-map-pin-filled"></i> Bhutan, India</li>
-                                 <li><i class="ti ti-clock"></i> 6 Days - 2 Nights</li>
+                           <div class="trip-meta flex items-center justify-between gap-3 2xl:gap-6">
+                              <ul class="list-none flex flex-col gap-3">
+                                 <li><i class="fa-solid fa-location-dot"></i> Bhutan, India</li>
+                                 <li><i class="fa-solid fa-clock"></i> 6 Days - 2 Nights</li>
                               </ul>
                               <div class="line"></div>
-                              <div class="text-end">
-                                 <span class="badge bg-primary mb-2">50% Off</span>
-                                 <h2 class="mb-0 trip-price">$350<span>$450</span></h2>
+                              <div class="text-right">
+                                 <span class="inline-block !px-[.65em] !py-[.35em] text-[.75em] font-bold leading-none text-center whitespace-nowrap align-baseline rounded-md bg-primary !mb-2 badge">50% Off</span>
+                                 <h2 class="!mb-0 trip-price text-[var(--heading)] font-semibold leading-[1.3] tracking-[-1px]">$350<span>$450</span></h2>
                               </div>
                            </div>
                            <!-- Button -->
-                           <a href="#" class="btn btn-light w-100">Book Now</a>
+                           <a href="#" class="button button-light w-full">Book Now</a>
                         </div>
                      </div>
                   </div>
 
                   <!-- Trip Card -->
-                  <div class="col-12 col-md-6 col-lg-4">
+                  <div class="col-span-12 md:col-span-6 lg:col-span-4">
                      <div class="trip-card fadeInUp" data-delay="0.6">
-                        <img src="./assets/15-BTz5Iye3.jpg" alt="">
+                        <img src="./assets/images/15-BTz5Iye3.jpg" alt="">
                         <!-- Trip Body -->
                         <div class="trip-body">
-                           <p class="mb-4 h4 trip-title">Adventure South Africa & Mozambique</p>
+                           <p class="!mb-4 trip-title text-[var(--heading)] font-semibold leading-[1.3] tracking-[-0.5px]">Adventure South Africa & Mozambique</p>
                            <!-- Trip Meta -->
-                           <div class="trip-meta d-flex align-items-center justify-content-between gap-3 gap-xxl-4">
-                              <ul class="list-unstyled d-flex flex-column gap-3">
-                                 <li><i class="ti ti-map-pin-filled"></i> Bhutan, India</li>
-                                 <li><i class="ti ti-clock"></i> 6 Days - 2 Nights</li>
+                           <div class="trip-meta flex items-center justify-between gap-3 2xl:gap-6">
+                              <ul class="list-none flex flex-col gap-3">
+                                 <li><i class="fa-solid fa-location-dot"></i> Bhutan, India</li>
+                                 <li><i class="fa-solid fa-clock"></i> 6 Days - 2 Nights</li>
                               </ul>
                               <div class="line"></div>
-                              <div class="text-end">
-                                 <span class="badge bg-primary mb-2">50% Off</span>
-                                 <h2 class="mb-0 trip-price">$250<span>$350</span></h2>
+                              <div class="text-right">
+                                 <span class="inline-block !px-[.65em] !py-[.35em] text-[.75em] font-bold leading-none text-center whitespace-nowrap align-baseline rounded-md bg-primary !mb-2 badge">50% Off</span>
+                                 <h2 class="!mb-0 trip-price text-[var(--heading)] font-semibold leading-[1.3] tracking-[-1px]">$250<span>$350</span></h2>
                               </div>
                            </div>
                            <!-- Button -->
-                           <a href="#" class="btn btn-light w-100">Book Now</a>
+                           <a href="#" class="button button-light w-full">Book Now</a>
                         </div>
                      </div>
                   </div>
@@ -765,13 +767,13 @@
          </section>
 
          <!-- ====== Deals Section ====== -->
-         <section class="deals-section" style="background-image: url('./assets/shape3-DWfRQdgp.png')">
+         <section class="deals-section" style="background-image: url('./assets/images/shape3-DWfRQdgp.png')">
             <!-- Countdown Timer -->
             <div class="countdown-timer">
-               <img class="fadeInUp" data-delay="0.3" src="./assets/50-off-chfDK6jI.png" alt="">
+               <img class="fadeInUp" data-delay="0.3" src="./assets/images/50-off-chfDK6jI.png" alt="">
 
                <!-- Countdown Clock -->
-               <ul class="list-unstyled flex-wrap justify-content-center fadeInUp" data-delay="0.5" id="countdownClock"
+               <ul class="list-none flex-wrap justify-center fadeInUp" data-delay="0.5" id="countdownClock"
                   data-target-date="2028-10-31" data-target-time="23:59:59">
                   <li><span id="days">00</span><span>Days</span></li>
                   <li><span id="hours">00</span><span>Hours</span></li>
@@ -786,18 +788,18 @@
                <div class="divider"></div>
 
                <!-- Section Heading -->
-               <div class="d-flex flex-wrap justify-content-between gap-5 align-items-center">
+               <div class="flex flex-wrap justify-between gap-12 items-center">
                   <div class="section-heading">
                      <span class="sub-title text-white">Deals &amp; Offers</span>
-                     <h2 class="mb-0 text-white">Last-Minute Deals</h2>
+                     <h2 class="!mb-0 text-white text-[clamp(30px,4vw,50px)] leading-[1.2] capitalize font-semibold tracking-[-1px]">Last-Minute Deals</h2>
                   </div>
 
                   <div class="deals-navigation-container">
                      <div class="deals-button-prev">
-                        <i class="icon-arrow-left"></i>
+                        <i class="fa-solid fa-arrow-left"></i>
                      </div>
                      <div class="deals-button-next">
-                        <i class="icon-arrow-right"></i>
+                        <i class="fa-solid fa-arrow-right"></i>
                      </div>
                   </div>
                </div>
@@ -811,15 +813,15 @@
                      <!-- Single Slide -->
                      <div class="swiper-slide">
                         <div class="deals-slide">
-                           <img src="./assets/16-BcGyq27i.jpg" alt="">
+                           <img src="./assets/images/16-BcGyq27i.jpg" alt="">
 
                            <!-- Deals Content -->
-                           <div class="d-flex flex-wrap mt-3 gap-3 justify-content-between align-items-center">
+                           <div class="flex flex-wrap !mt-3 gap-3 justify-between items-center">
                               <div>
-                                 <p class="mb-1 h4">Nepal City</p>
-                                 <p class="mb-0">$160</p>
+                                 <p class="!mb-1 text-[var(--heading)] font-semibold leading-[1.3] tracking-[-0.5px]">Nepal City</p>
+                                 <p class="!mb-0">$160</p>
                               </div>
-                              <span class="badge bg-primary"><i class="ti ti-star"></i> 4.9</span>
+                              <span class="inline-block !px-[.65em] !py-[.35em] text-[.75em] font-bold leading-none text-center whitespace-nowrap align-baseline rounded-md bg-primary badge"><i class="fa-solid fa-star"></i> 4.9</span>
                            </div>
                         </div>
                      </div>
@@ -827,15 +829,15 @@
                      <!-- Single Slide -->
                      <div class="swiper-slide">
                         <div class="deals-slide">
-                           <img src="./assets/17-B0KjAa5A.jpg" alt="">
+                           <img src="./assets/images/17-B0KjAa5A.jpg" alt="">
 
                            <!-- Deals Content -->
-                           <div class="d-flex flex-wrap mt-3 gap-3 justify-content-between align-items-center">
+                           <div class="flex flex-wrap !mt-3 gap-3 justify-between items-center">
                               <div>
-                                 <p class="mb-1 h4">Dhaka City</p>
-                                 <p class="mb-0">$160</p>
+                                 <p class="!mb-1 text-[var(--heading)] font-semibold leading-[1.3] tracking-[-0.5px]">Dhaka City</p>
+                                 <p class="!mb-0">$160</p>
                               </div>
-                              <span class="badge bg-primary"><i class="ti ti-star"></i> 4.9</span>
+                              <span class="inline-block !px-[.65em] !py-[.35em] text-[.75em] font-bold leading-none text-center whitespace-nowrap align-baseline rounded-md bg-primary badge"><i class="fa-solid fa-star"></i> 4.9</span>
                            </div>
                         </div>
                      </div>
@@ -843,15 +845,15 @@
                      <!-- Single Slide -->
                      <div class="swiper-slide">
                         <div class="deals-slide">
-                           <img src="./assets/18-DRTqUw_Z.jpg" alt="">
+                           <img src="./assets/images/18-DRTqUw_Z.jpg" alt="">
 
                            <!-- Deals Content -->
-                           <div class="d-flex flex-wrap mt-3 gap-3 justify-content-between align-items-center">
+                           <div class="flex flex-wrap !mt-3 gap-3 justify-between items-center">
                               <div>
-                                 <p class="mb-1 h4">Sylhet City</p>
-                                 <p class="mb-0">$160</p>
+                                 <p class="!mb-1 text-[var(--heading)] font-semibold leading-[1.3] tracking-[-0.5px]">Sylhet City</p>
+                                 <p class="!mb-0">$160</p>
                               </div>
-                              <span class="badge bg-primary"><i class="ti ti-star"></i> 4.9</span>
+                              <span class="inline-block !px-[.65em] !py-[.35em] text-[.75em] font-bold leading-none text-center whitespace-nowrap align-baseline rounded-md bg-primary badge"><i class="fa-solid fa-star"></i> 4.9</span>
                            </div>
                         </div>
                      </div>
@@ -859,15 +861,15 @@
                      <!-- Single Slide -->
                      <div class="swiper-slide">
                         <div class="deals-slide">
-                           <img src="./assets/19-CmYBBpED.jpg" alt="">
+                           <img src="./assets/images/19-CmYBBpED.jpg" alt="">
 
                            <!-- Deals Content -->
-                           <div class="d-flex flex-wrap mt-3 gap-3 justify-content-between align-items-center">
+                           <div class="flex flex-wrap !mt-3 gap-3 justify-between items-center">
                               <div>
-                                 <p class="mb-1 h4">Cox's Bazar City</p>
-                                 <p class="mb-0">$160</p>
+                                 <p class="!mb-1 text-[var(--heading)] font-semibold leading-[1.3] tracking-[-0.5px]">Cox's Bazar City</p>
+                                 <p class="!mb-0">$160</p>
                               </div>
-                              <span class="badge bg-primary"><i class="ti ti-star"></i> 4.9</span>
+                              <span class="inline-block !px-[.65em] !py-[.35em] text-[.75em] font-bold leading-none text-center whitespace-nowrap align-baseline rounded-md bg-primary badge"><i class="fa-solid fa-star"></i> 4.9</span>
                            </div>
                         </div>
                      </div>
@@ -875,15 +877,15 @@
                      <!-- Single Slide -->
                      <div class="swiper-slide">
                         <div class="deals-slide">
-                           <img src="./assets/16-BcGyq27i.jpg" alt="">
+                           <img src="./assets/images/16-BcGyq27i.jpg" alt="">
 
                            <!-- Deals Content -->
-                           <div class="d-flex flex-wrap mt-3 gap-3 justify-content-between align-items-center">
+                           <div class="flex flex-wrap !mt-3 gap-3 justify-between items-center">
                               <div>
-                                 <p class="mb-1 h4">Paro City</p>
-                                 <p class="mb-0">$160</p>
+                                 <p class="!mb-1 text-[var(--heading)] font-semibold leading-[1.3] tracking-[-0.5px]">Paro City</p>
+                                 <p class="!mb-0">$160</p>
                               </div>
-                              <span class="badge bg-primary"><i class="ti ti-star"></i> 4.9</span>
+                              <span class="inline-block !px-[.65em] !py-[.35em] text-[.75em] font-bold leading-none text-center whitespace-nowrap align-baseline rounded-md bg-primary badge"><i class="fa-solid fa-star"></i> 4.9</span>
                            </div>
                         </div>
                      </div>
@@ -891,15 +893,15 @@
                      <!-- Single Slide -->
                      <div class="swiper-slide">
                         <div class="deals-slide">
-                           <img src="./assets/17-B0KjAa5A.jpg" alt="">
+                           <img src="./assets/images/17-B0KjAa5A.jpg" alt="">
 
                            <!-- Deals Content -->
-                           <div class="d-flex flex-wrap mt-3 gap-3 justify-content-between align-items-center">
+                           <div class="flex flex-wrap !mt-3 gap-3 justify-between items-center">
                               <div>
-                                 <p class="mb-1 h4">Galle City</p>
-                                 <p class="mb-0">$160</p>
+                                 <p class="!mb-1 text-[var(--heading)] font-semibold leading-[1.3] tracking-[-0.5px]">Galle City</p>
+                                 <p class="!mb-0">$160</p>
                               </div>
-                              <span class="badge bg-primary"><i class="ti ti-star"></i> 4.9</span>
+                              <span class="inline-block !px-[.65em] !py-[.35em] text-[.75em] font-bold leading-none text-center whitespace-nowrap align-baseline rounded-md bg-primary badge"><i class="fa-solid fa-star"></i> 4.9</span>
                            </div>
                         </div>
                      </div>
@@ -907,15 +909,15 @@
                      <!-- Single Slide -->
                      <div class="swiper-slide">
                         <div class="deals-slide">
-                           <img src="./assets/18-DRTqUw_Z.jpg" alt="">
+                           <img src="./assets/images/18-DRTqUw_Z.jpg" alt="">
 
                            <!-- Deals Content -->
-                           <div class="d-flex flex-wrap mt-3 gap-3 justify-content-between align-items-center">
+                           <div class="flex flex-wrap !mt-3 gap-3 justify-between items-center">
                               <div>
-                                 <p class="mb-1 h4">Mumbai City</p>
-                                 <p class="mb-0">$160</p>
+                                 <p class="!mb-1 text-[var(--heading)] font-semibold leading-[1.3] tracking-[-0.5px]">Mumbai City</p>
+                                 <p class="!mb-0">$160</p>
                               </div>
-                              <span class="badge bg-primary"><i class="ti ti-star"></i> 4.9</span>
+                              <span class="inline-block !px-[.65em] !py-[.35em] text-[.75em] font-bold leading-none text-center whitespace-nowrap align-baseline rounded-md bg-primary badge"><i class="fa-solid fa-star"></i> 4.9</span>
                            </div>
                         </div>
                      </div>
@@ -923,15 +925,15 @@
                      <!-- Single Slide -->
                      <div class="swiper-slide">
                         <div class="deals-slide">
-                           <img src="./assets/19-CmYBBpED.jpg" alt="">
+                           <img src="./assets/images/19-CmYBBpED.jpg" alt="">
 
                            <!-- Deals Content -->
-                           <div class="d-flex flex-wrap mt-3 gap-3 justify-content-between align-items-center">
+                           <div class="flex flex-wrap !mt-3 gap-3 justify-between items-center">
                               <div>
-                                 <p class="mb-1 h4">Pune City</p>
-                                 <p class="mb-0">$160</p>
+                                 <p class="!mb-1 text-[var(--heading)] font-semibold leading-[1.3] tracking-[-0.5px]">Pune City</p>
+                                 <p class="!mb-0">$160</p>
                               </div>
-                              <span class="badge bg-primary"><i class="ti ti-star"></i> 4.9</span>
+                              <span class="inline-block !px-[.65em] !py-[.35em] text-[.75em] font-bold leading-none text-center whitespace-nowrap align-baseline rounded-md bg-primary badge"><i class="fa-solid fa-star"></i> 4.9</span>
                            </div>
                         </div>
                      </div>
@@ -946,47 +948,47 @@
 
          <!-- ====== Why Choose Section ====== -->
          <section class="why-choose-section style-two bg-secondary"
-            style="background-image: url('./assets/shape8-MzaXpiWi.png');">
+            style="background-image: url('./assets/images/shape8-MzaXpiWi.png');">
             <!-- Divider -->
             <div class="divider"></div>
 
-            <div class="container">
-               <div class="row g-5 align-items-center">
+            <div class="w-full !mx-auto !px-3 max-w-[320px] min-[400px]:max-w-[360px] min-[480px]:max-w-[420px] min-[576px]:max-w-[540px] min-[768px]:max-w-[720px] min-[992px]:max-w-[960px] min-[1200px]:max-w-[1140px] min-[1400px]:max-w-[1320px]">
+               <div class="grid grid-cols-12 gap-12 items-center">
                   <!-- Why Choose Thumbnail -->
-                  <div class="col-12 col-lg-6">
+                  <div class="col-span-12 lg:col-span-6">
                      <div class="why-choose-thumbnail">
                         <!-- First Image -->
                         <div class="first-img fadeInUp" data-delay="0.2">
-                           <img src="./assets/21-BGWjMU9L.jpg" alt="">
+                           <img src="./assets/images/21-BGWjMU9L.jpg" alt="">
                         </div>
 
                         <!-- Second Image -->
                         <div class="second-img fadeInUp" data-delay="0.4">
-                           <img src="./assets/20-BZ5j6YII.jpg" alt="">
+                           <img src="./assets/images/20-BZ5j6YII.jpg" alt="">
                         </div>
 
                         <!-- Third Image -->
                         <div class="third-img fadeInUp" data-delay="0.6">
-                           <img src="./assets/22-DjfmzUIk.jpg" alt="">
+                           <img src="./assets/images/22-DjfmzUIk.jpg" alt="">
                         </div>
                      </div>
                   </div>
 
                   <!-- Why Choose Content -->
-                  <div class="col-12 col-lg-6">
-                     <div class="why-choose-content ps-xxl-5">
+                  <div class="col-span-12 lg:col-span-6">
+                     <div class="why-choose-content 2xl:!ps-12">
                         <div class="section-heading">
                            <span class="sub-title">Why Choose Us</span>
-                           <h2 class="mb-4">Amazing Featured Tour Package the World</h2>
-                           <p class="mb-5">At Express Travel, we believe in the transformative power of travel. As avid
+                           <h2 class="!mb-4 text-[clamp(30px,4vw,50px)] leading-[1.2] capitalize text-[var(--heading)] font-semibold tracking-[-1px]">Amazing Featured Tour Package the World</h2>
+                           <p class="!mb-12">At Express Travel, we believe in the transformative power of travel. As avid
                               explorers ourselves, we understand the desire to uncover.we understand the desire to
                               uncover.
                            </p>
                         </div>
 
-                        <div class="d-flex flex-column gap-4 mb-5">
+                        <div class="flex flex-col gap-[30px] !mb-12">
                            <!-- Single Item -->
-                           <div class="about-card-sm d-flex align-items-center gap-2 gap-sm-3">
+                           <div class="about-card-sm flex items-center gap-2 sm:gap-3">
                               <div class="icon bg-white">
                                  <svg xmlns="http://www.w3.org/2000/svg" width="39" height="40" viewBox="0 0 39 40"
                                     fill="none">
@@ -995,13 +997,13 @@
                                        fill="#161920" />
                                  </svg>
                               </div>
-                              <p class="mb-0 h4">Safety First Always</p>
+                              <p class="!mb-0 text-[var(--heading)] font-semibold leading-[1.3] tracking-[-0.5px]">Safety First Always</p>
                               <div class="line"></div>
-                              <p class="mb-0">We believe in the power of travel As avid explorer.</p>
+                              <p class="!mb-0">We believe in the power of travel As avid explorer.</p>
                            </div>
 
                            <!-- Single Item -->
-                           <div class="about-card-sm d-flex align-items-center gap-2 gap-sm-3">
+                           <div class="about-card-sm flex items-center gap-2 sm:gap-3">
                               <div class="icon bg-white">
                                  <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox=" 0 0 40 40"
                                     fill="none">
@@ -1026,15 +1028,15 @@
                                     </defs>
                                  </svg>
                               </div>
-                              <p class="mb-0 h4">Adventure and Climbing</p>
+                              <p class="!mb-0 text-[var(--heading)] font-semibold leading-[1.3] tracking-[-0.5px]">Adventure and Climbing</p>
                               <div class="line"></div>
-                              <p class="mb-0">We believe in the power of travel As avid explorer.</p>
+                              <p class="!mb-0">We believe in the power of travel As avid explorer.</p>
                            </div>
                         </div>
 
                         <!-- Button -->
-                        <a href="about-us.html" class="btn btn-primary">Explore More <i
-                              class="icon-arrow-right"></i></a>
+                        <a href="about-us.html" class="button button-primary">Explore More <i
+                              class="fa-solid fa-arrow-right"></i></a>
                      </div>
                   </div>
                </div>
@@ -1049,23 +1051,23 @@
             <!-- Divider -->
             <div class="divider"></div>
 
-            <div class="container">
-               <div class="row g-5 align-items-end">
-                  <div class="col-12 col-sm-6">
+            <div class="w-full !mx-auto !px-3 max-w-[320px] min-[400px]:max-w-[360px] min-[480px]:max-w-[420px] min-[576px]:max-w-[540px] min-[768px]:max-w-[720px] min-[992px]:max-w-[960px] min-[1200px]:max-w-[1140px] min-[1400px]:max-w-[1320px]">
+               <div class="grid grid-cols-12 gap-12 items-end">
+                  <div class="col-span-12 sm:col-span-6">
                      <!-- Section Heading -->
                      <div class="section-heading">
                         <span class="sub-title">Testimonial</span>
-                        <h2 class="mb-0">What Our Clients Say</h2>
+                        <h2 class="!mb-0 text-[clamp(30px,4vw,50px)] leading-[1.2] capitalize text-[var(--heading)] font-semibold tracking-[-1px]">What Our Clients Say</h2>
                      </div>
                   </div>
 
-                  <div class="col-12 col-sm-6">
-                     <div class="testimonial-navigation-container justify-content-sm-end">
+                  <div class="col-span-12 sm:col-span-6">
+                     <div class="testimonial-navigation-container sm:justify-end">
                         <div class="testimonial-button-prev">
-                           <i class="icon-arrow-left"></i>
+                           <i class="fa-solid fa-arrow-left"></i>
                         </div>
                         <div class="testimonial-button-next">
-                           <i class="icon-arrow-right"></i>
+                           <i class="fa-solid fa-arrow-right"></i>
                         </div>
                      </div>
                   </div>
@@ -1077,7 +1079,7 @@
                   <div class="swiper-wrapper">
                      <!-- Testimonial Card -->
                      <div class="swiper-slide testimonial-card"
-                        style="background-image: url('./assets/24-Dql_CePn.jpg');">
+                        style="background-image: url('./assets/images/24-Dql_CePn.jpg');">
                         <!-- Testimonial Content -->
                         <div class="testimonial-content">
                            <svg width="54" height="54" viewBox="0 0 54 54" fill="none"
@@ -1086,25 +1088,25 @@
                                  d="M12.6562 8.19922C5.67612 8.19922 0 13.8769 0 20.8555C0 27.2268 4.7307 32.5137 10.8672 33.385C10.3759 36.9539 9.01325 40.3497 6.88426 43.2944C6.47019 43.8691 6.4857 44.6477 6.9275 45.2039C7.36098 45.7511 8.11424 45.9586 8.77532 45.6797C18.8206 41.4868 25.3125 31.7412 25.3125 20.8555C25.3125 13.8769 19.6364 8.19922 12.6562 8.19922ZM41.3438 8.19922C34.3636 8.19922 28.6875 13.8769 28.6875 20.8555C28.6875 27.2268 33.4182 32.5137 39.5547 33.385C39.0634 36.9539 37.7008 40.3497 35.5718 43.2944C35.1577 43.8691 35.1732 44.6477 35.615 45.2039C36.0485 45.7511 36.8017 45.9586 37.4628 45.6797C47.5081 41.4868 54 31.7412 54 20.8555C54 13.8769 48.3239 8.19922 41.3438 8.19922Z"
                                  fill="#0008CA" />
                            </svg>
-                           <p class="testimonial-text">â€œWorking with several word the templates the last years only can
+                           <p class="testimonial-text">“Working with several word the templates the last years only can
                               say
                               this is best every level
                               use it for my reviews that I hav already are company and reviews that I hav already are
                               company
                               and the reviews that I have already are all excellent.</p>
-                           <div class="border-top"></div>
-                           <p class="h4">Marvin McKinney</p>
+                           <div class="border-t"></div>
+                           <p class="text-[var(--heading)] font-semibold leading-[1.3] tracking-[-0.5px]">Marvin McKinney</p>
                            <span>Product Manager</span>
                         </div>
 
                         <!-- Testimonial Thumbnail -->
-                        <div class="testimonial-thumbnail" style="background-image: url('./assets/24-Dql_CePn.jpg');">
+                        <div class="testimonial-thumbnail" style="background-image: url('./assets/images/24-Dql_CePn.jpg');">
                         </div>
                      </div>
 
                      <!-- Testimonial Card -->
                      <div class="swiper-slide testimonial-card"
-                        style="background-image: url('./assets/25-Ff-0QdpM.jpg');">
+                        style="background-image: url('./assets/images/25-Ff-0QdpM.jpg');">
                         <!-- Testimonial Content -->
                         <div class="testimonial-content">
                            <svg width="54" height="54" viewBox="0 0 54 54" fill="none"
@@ -1113,25 +1115,25 @@
                                  d="M12.6562 8.19922C5.67612 8.19922 0 13.8769 0 20.8555C0 27.2268 4.7307 32.5137 10.8672 33.385C10.3759 36.9539 9.01325 40.3497 6.88426 43.2944C6.47019 43.8691 6.4857 44.6477 6.9275 45.2039C7.36098 45.7511 8.11424 45.9586 8.77532 45.6797C18.8206 41.4868 25.3125 31.7412 25.3125 20.8555C25.3125 13.8769 19.6364 8.19922 12.6562 8.19922ZM41.3438 8.19922C34.3636 8.19922 28.6875 13.8769 28.6875 20.8555C28.6875 27.2268 33.4182 32.5137 39.5547 33.385C39.0634 36.9539 37.7008 40.3497 35.5718 43.2944C35.1577 43.8691 35.1732 44.6477 35.615 45.2039C36.0485 45.7511 36.8017 45.9586 37.4628 45.6797C47.5081 41.4868 54 31.7412 54 20.8555C54 13.8769 48.3239 8.19922 41.3438 8.19922Z"
                                  fill="#0008CA" />
                            </svg>
-                           <p class="testimonial-text">â€œWorking with several word the templates the last years only can
+                           <p class="testimonial-text">“Working with several word the templates the last years only can
                               say
                               this is best every level
                               use it for my reviews that I hav already are company and reviews that I hav already are
                               company
                               and the reviews that I have already are all excellent.</p>
-                           <div class="border-top"></div>
-                           <p class="h4">Marvin McKinney</p>
+                           <div class="border-t"></div>
+                           <p class="text-[var(--heading)] font-semibold leading-[1.3] tracking-[-0.5px]">Marvin McKinney</p>
                            <span>Product Manager</span>
                         </div>
 
                         <!-- Testimonial Thumbnail -->
-                        <div class="testimonial-thumbnail" style="background-image: url('./assets/25-Ff-0QdpM.jpg');">
+                        <div class="testimonial-thumbnail" style="background-image: url('./assets/images/25-Ff-0QdpM.jpg');">
                         </div>
                      </div>
 
                      <!-- Testimonial Card -->
                      <div class="swiper-slide testimonial-card slide-expand"
-                        style="background-image: url('./assets/23-n1hwUJ94.jpg');">
+                        style="background-image: url('./assets/images/23-n1hwUJ94.jpg');">
                         <!-- Testimonial Content -->
                         <div class="testimonial-content">
                            <svg width="54" height="54" viewBox="0 0 54 54" fill="none"
@@ -1140,25 +1142,25 @@
                                  d="M12.6562 8.19922C5.67612 8.19922 0 13.8769 0 20.8555C0 27.2268 4.7307 32.5137 10.8672 33.385C10.3759 36.9539 9.01325 40.3497 6.88426 43.2944C6.47019 43.8691 6.4857 44.6477 6.9275 45.2039C7.36098 45.7511 8.11424 45.9586 8.77532 45.6797C18.8206 41.4868 25.3125 31.7412 25.3125 20.8555C25.3125 13.8769 19.6364 8.19922 12.6562 8.19922ZM41.3438 8.19922C34.3636 8.19922 28.6875 13.8769 28.6875 20.8555C28.6875 27.2268 33.4182 32.5137 39.5547 33.385C39.0634 36.9539 37.7008 40.3497 35.5718 43.2944C35.1577 43.8691 35.1732 44.6477 35.615 45.2039C36.0485 45.7511 36.8017 45.9586 37.4628 45.6797C47.5081 41.4868 54 31.7412 54 20.8555C54 13.8769 48.3239 8.19922 41.3438 8.19922Z"
                                  fill="#0008CA" />
                            </svg>
-                           <p class="testimonial-text">â€œWorking with several word the templates the last years only can
+                           <p class="testimonial-text">“Working with several word the templates the last years only can
                               say
                               this is best every level
                               use it for my reviews that I hav already are company and reviews that I hav already are
                               company
                               and the reviews that I have already are all excellent.</p>
-                           <div class="border-top"></div>
-                           <p class="h4">Marvin McKinney</p>
+                           <div class="border-t"></div>
+                           <p class="text-[var(--heading)] font-semibold leading-[1.3] tracking-[-0.5px]">Marvin McKinney</p>
                            <span>Product Manager</span>
                         </div>
 
                         <!-- Testimonial Thumbnail -->
-                        <div class="testimonial-thumbnail" style="background-image: url('./assets/23-n1hwUJ94.jpg');">
+                        <div class="testimonial-thumbnail" style="background-image: url('./assets/images/23-n1hwUJ94.jpg');">
                         </div>
                      </div>
 
                      <!-- Testimonial Card -->
                      <div class="swiper-slide testimonial-card"
-                        style="background-image: url('./assets/24-Dql_CePn.jpg');">
+                        style="background-image: url('./assets/images/24-Dql_CePn.jpg');">
                         <!-- Testimonial Content -->
                         <div class="testimonial-content">
                            <svg width="54" height="54" viewBox="0 0 54 54" fill="none"
@@ -1167,25 +1169,25 @@
                                  d="M12.6562 8.19922C5.67612 8.19922 0 13.8769 0 20.8555C0 27.2268 4.7307 32.5137 10.8672 33.385C10.3759 36.9539 9.01325 40.3497 6.88426 43.2944C6.47019 43.8691 6.4857 44.6477 6.9275 45.2039C7.36098 45.7511 8.11424 45.9586 8.77532 45.6797C18.8206 41.4868 25.3125 31.7412 25.3125 20.8555C25.3125 13.8769 19.6364 8.19922 12.6562 8.19922ZM41.3438 8.19922C34.3636 8.19922 28.6875 13.8769 28.6875 20.8555C28.6875 27.2268 33.4182 32.5137 39.5547 33.385C39.0634 36.9539 37.7008 40.3497 35.5718 43.2944C35.1577 43.8691 35.1732 44.6477 35.615 45.2039C36.0485 45.7511 36.8017 45.9586 37.4628 45.6797C47.5081 41.4868 54 31.7412 54 20.8555C54 13.8769 48.3239 8.19922 41.3438 8.19922Z"
                                  fill="#0008CA" />
                            </svg>
-                           <p class="testimonial-text">â€œWorking with several word the templates the last years only can
+                           <p class="testimonial-text">“Working with several word the templates the last years only can
                               say
                               this is best every level
                               use it for my reviews that I hav already are company and reviews that I hav already are
                               company
                               and the reviews that I have already are all excellent.</p>
-                           <div class="border-top"></div>
-                           <p class="h4">Marvin McKinney</p>
+                           <div class="border-t"></div>
+                           <p class="text-[var(--heading)] font-semibold leading-[1.3] tracking-[-0.5px]">Marvin McKinney</p>
                            <span>Product Manager</span>
                         </div>
 
                         <!-- Testimonial Thumbnail -->
-                        <div class="testimonial-thumbnail" style="background-image: url('./assets/24-Dql_CePn.jpg');">
+                        <div class="testimonial-thumbnail" style="background-image: url('./assets/images/24-Dql_CePn.jpg');">
                         </div>
                      </div>
 
                      <!-- Testimonial Card -->
                      <div class="swiper-slide testimonial-card"
-                        style="background-image: url('./assets/25-Ff-0QdpM.jpg');">
+                        style="background-image: url('./assets/images/25-Ff-0QdpM.jpg');">
                         <!-- Testimonial Content -->
                         <div class="testimonial-content">
                            <svg width="54" height="54" viewBox="0 0 54 54" fill="none"
@@ -1194,25 +1196,25 @@
                                  d="M12.6562 8.19922C5.67612 8.19922 0 13.8769 0 20.8555C0 27.2268 4.7307 32.5137 10.8672 33.385C10.3759 36.9539 9.01325 40.3497 6.88426 43.2944C6.47019 43.8691 6.4857 44.6477 6.9275 45.2039C7.36098 45.7511 8.11424 45.9586 8.77532 45.6797C18.8206 41.4868 25.3125 31.7412 25.3125 20.8555C25.3125 13.8769 19.6364 8.19922 12.6562 8.19922ZM41.3438 8.19922C34.3636 8.19922 28.6875 13.8769 28.6875 20.8555C28.6875 27.2268 33.4182 32.5137 39.5547 33.385C39.0634 36.9539 37.7008 40.3497 35.5718 43.2944C35.1577 43.8691 35.1732 44.6477 35.615 45.2039C36.0485 45.7511 36.8017 45.9586 37.4628 45.6797C47.5081 41.4868 54 31.7412 54 20.8555C54 13.8769 48.3239 8.19922 41.3438 8.19922Z"
                                  fill="#0008CA" />
                            </svg>
-                           <p class="testimonial-text">â€œWorking with several word the templates the last years only can
+                           <p class="testimonial-text">“Working with several word the templates the last years only can
                               say
                               this is best every level
                               use it for my reviews that I hav already are company and reviews that I hav already are
                               company
                               and the reviews that I have already are all excellent.</p>
-                           <div class="border-top"></div>
-                           <p class="h4">Marvin McKinney</p>
+                           <div class="border-t"></div>
+                           <p class="text-[var(--heading)] font-semibold leading-[1.3] tracking-[-0.5px]">Marvin McKinney</p>
                            <span>Product Manager</span>
                         </div>
 
                         <!-- Testimonial Thumbnail -->
-                        <div class="testimonial-thumbnail" style="background-image: url('./assets/25-Ff-0QdpM.jpg');">
+                        <div class="testimonial-thumbnail" style="background-image: url('./assets/images/25-Ff-0QdpM.jpg');">
                         </div>
                      </div>
 
                      <!-- Testimonial Card -->
                      <div class="swiper-slide testimonial-card"
-                        style="background-image: url('./assets/23-n1hwUJ94.jpg');">
+                        style="background-image: url('./assets/images/23-n1hwUJ94.jpg');">
                         <!-- Testimonial Content -->
                         <div class="testimonial-content">
                            <svg width="54" height="54" viewBox="0 0 54 54" fill="none"
@@ -1221,19 +1223,19 @@
                                  d="M12.6562 8.19922C5.67612 8.19922 0 13.8769 0 20.8555C0 27.2268 4.7307 32.5137 10.8672 33.385C10.3759 36.9539 9.01325 40.3497 6.88426 43.2944C6.47019 43.8691 6.4857 44.6477 6.9275 45.2039C7.36098 45.7511 8.11424 45.9586 8.77532 45.6797C18.8206 41.4868 25.3125 31.7412 25.3125 20.8555C25.3125 13.8769 19.6364 8.19922 12.6562 8.19922ZM41.3438 8.19922C34.3636 8.19922 28.6875 13.8769 28.6875 20.8555C28.6875 27.2268 33.4182 32.5137 39.5547 33.385C39.0634 36.9539 37.7008 40.3497 35.5718 43.2944C35.1577 43.8691 35.1732 44.6477 35.615 45.2039C36.0485 45.7511 36.8017 45.9586 37.4628 45.6797C47.5081 41.4868 54 31.7412 54 20.8555C54 13.8769 48.3239 8.19922 41.3438 8.19922Z"
                                  fill="#0008CA" />
                            </svg>
-                           <p class="testimonial-text">â€œWorking with several word the templates the last years only can
+                           <p class="testimonial-text">“Working with several word the templates the last years only can
                               say
                               this is best every level
                               use it for my reviews that I hav already are company and reviews that I hav already are
                               company
                               and the reviews that I have already are all excellent.</p>
-                           <div class="border-top"></div>
-                           <p class="h4">Marvin McKinney</p>
+                           <div class="border-t"></div>
+                           <p class="text-[var(--heading)] font-semibold leading-[1.3] tracking-[-0.5px]">Marvin McKinney</p>
                            <span>Product Manager</span>
                         </div>
 
                         <!-- Testimonial Thumbnail -->
-                        <div class="testimonial-thumbnail" style="background-image: url('./assets/23-n1hwUJ94.jpg');">
+                        <div class="testimonial-thumbnail" style="background-image: url('./assets/images/23-n1hwUJ94.jpg');">
                         </div>
                      </div>
                   </div>
@@ -1245,27 +1247,27 @@
          </section>
 
          <!-- ====== Contact Section ====== -->
-         <section class="contact-section jarallax" style="background-image: url('./assets/34-LkIydPY3.jpg');">
+         <section class="contact-section jarallax" style="background-image: url('./assets/images/34-LkIydPY3.jpg');">
             <!-- Divider -->
             <div class="divider"></div>
 
-            <div class="container">
-               <div class="row g-5">
-                  <div class="col-12 col-lg-6 order-2 order-lg-0">
+            <div class="w-full !mx-auto !px-3 max-w-[320px] min-[400px]:max-w-[360px] min-[480px]:max-w-[420px] min-[576px]:max-w-[540px] min-[768px]:max-w-[720px] min-[992px]:max-w-[960px] min-[1200px]:max-w-[1140px] min-[1400px]:max-w-[1320px]">
+               <div class="grid grid-cols-12 gap-12">
+                  <div class="col-span-12 lg:col-span-6 order-2 lg:order-0">
                      <div class="section-heading">
                         <span class="sub-title text-white">Get in touch</span>
-                        <h2 class="mb-4 text-white">Do You Need Help For Your Next Projects?</h2>
-                        <p class="text-white mb-5">At Express Travel, we believe in the transformative power of travel.
+                        <h2 class="!mb-4 text-white text-[clamp(30px,4vw,50px)] leading-[1.2] capitalize font-semibold tracking-[-1px]">Do You Need Help For Your Next Projects?</h2>
+                        <p class="text-white !mb-12">At Express Travel, we believe in the transformative power of travel.
                            As
                            avid explorers ourselves, we understand the desire to uncover experiences, forge understand
                            the
                            desire meaningful.</p>
                      </div>
 
-                     <form class="me-lg-5" action="#">
+                     <form class="lg:!me-12" action="#">
                         <div class="contact-form">
-                           <div class="row g-4">
-                              <div class="col-12">
+                           <div class="grid grid-cols-12 gap-[30px]">
+                              <div class="col-span-12">
                                  <div class="form-group">
                                     <label for="name">
                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
@@ -1278,11 +1280,11 @@
                                              stroke="#767676" stroke-width="1.5" />
                                        </svg>
                                     </label>
-                                    <input type="text" id="name" class="form-control bg-secondary" name="name"
+                                    <input type="text" id="name" class="h-[50px] w-full rounded-lg border-0 bg-secondary !px-5 !py-2 text-base text-[var(--text)] placeholder:text-[var(--text)] focus:shadow-none" name="name"
                                        placeholder="First Name *">
                                  </div>
                               </div>
-                              <div class="col-12">
+                              <div class="col-span-12">
                                  <div class="form-group">
                                     <label for="email">
                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
@@ -1295,11 +1297,11 @@
                                              fill="#767676" />
                                        </svg>
                                     </label>
-                                    <input type="email" id="email" class="form-control bg-secondary" name="email"
+                                    <input type="email" id="email" class="h-[50px] w-full rounded-lg border-0 bg-secondary !px-5 !py-2 text-base text-[var(--text)] placeholder:text-[var(--text)] focus:shadow-none" name="email"
                                        placeholder="Email Here *">
                                  </div>
                               </div>
-                              <div class="col-12">
+                              <div class="col-span-12">
                                  <select name="subject" id="subject" class="tourly-select2 bg-secondary">
                                     <option value="" selected>Select Subject</option>
                                     <option value="tour-booking">Tour Booking</option>
@@ -1308,7 +1310,7 @@
                                     <option value="travel-tips">Travel Tips</option>
                                  </select>
                               </div>
-                              <div class="col-12">
+                              <div class="col-span-12">
                                  <div class="form-group">
                                     <label for="message">
                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
@@ -1318,39 +1320,39 @@
                                              fill="#767676" />
                                        </svg>
                                     </label>
-                                    <textarea name="message" id="message" class="form-control bg-secondary"
+                                    <textarea name="message" id="message" class="min-h-[130px] w-full rounded-lg border-0 bg-secondary !px-5 !py-2 text-base text-[var(--text)] placeholder:text-[var(--text)] focus:shadow-none"
                                        placeholder="Your Comment *"></textarea>
                                  </div>
                               </div>
                            </div>
                         </div>
                         <div class="submit-btn">
-                           <button type="submit" class="btn btn-light">Submit Message <i
-                                 class="icon-arrow-right"></i></button>
+                           <button type="submit" class="button button-light">Submit Message <i
+                                 class="fa-solid fa-arrow-right"></i></button>
                         </div>
                      </form>
                   </div>
 
-                  <div class="col-12 col-lg-6">
-                     <div class="row g-4 align-items-center">
-                        <div class="col-12 col-sm-6">
-                           <div class="d-flex gap-5 flex-column">
+                  <div class="col-span-12 lg:col-span-6">
+                     <div class="grid grid-cols-12 gap-[30px] items-center">
+                        <div class="col-span-12 sm:col-span-6">
+                           <div class="flex gap-12 flex-col">
                               <div class="happy-counts fadeInUp" data-delay="0.2">
-                                 <p class="counter mb-0 h3">976<span>+</span></p>
-                                 <p class="mb-0 h5">Happy Traveller</p>
+                                 <p class="counter !mb-0 font-semibold leading-[1.3] tracking-[-1px]">976<span>+</span></p>
+                                 <p class="!mb-0 text-white text-base min-[1200px]:text-xl font-semibold leading-none tracking-[-0.5px]">Happy Traveller</p>
                               </div>
 
                               <div class="happy-counts fadeInUp" data-delay="0.4">
-                                 <p class="counter mb-0 h3">805<span>+</span></p>
-                                 <p class="mb-0 h5">Positive Review</p>
+                                 <p class="counter !mb-0 font-semibold leading-[1.3] tracking-[-1px]">805<span>+</span></p>
+                                 <p class="!mb-0 text-white text-base min-[1200px]:text-xl font-semibold leading-none tracking-[-0.5px]">Positive Review</p>
                               </div>
                            </div>
                         </div>
 
-                        <div class="col-12 col-sm-6">
+                        <div class="col-span-12 sm:col-span-6">
                            <div class="happy-counts fadeInUp" data-delay="0.6">
-                              <p class="counter mb-0 h3">745<span>+</span></p>
-                              <p class="mb-0 h5">Award Wining</p>
+                              <p class="counter !mb-0 font-semibold leading-[1.3] tracking-[-1px]">745<span>+</span></p>
+                              <p class="!mb-0 text-white text-base min-[1200px]:text-xl font-semibold leading-none tracking-[-0.5px]">Award Wining</p>
                            </div>
                         </div>
                      </div>
@@ -1365,21 +1367,21 @@
             <div class="divider"></div>
 
             <!-- Section Heading -->
-            <div class="container">
-               <div class="row g-5 align-items-end">
+            <div class="w-full !mx-auto !px-3 max-w-[320px] min-[400px]:max-w-[360px] min-[480px]:max-w-[420px] min-[576px]:max-w-[540px] min-[768px]:max-w-[720px] min-[992px]:max-w-[960px] min-[1200px]:max-w-[1140px] min-[1400px]:max-w-[1320px]">
+               <div class="grid grid-cols-12 gap-12 items-end">
                   <!-- Section Heading -->
-                  <div class="col-12 col-sm-6">
+                  <div class="col-span-12 sm:col-span-6">
                      <div class="section-heading">
                         <span class="sub-title">News &amp; Updates</span>
-                        <h2 class="mb-0">Our Latest News &amp; Articles</h2>
+                        <h2 class="!mb-0 text-[clamp(30px,4vw,50px)] leading-[1.2] capitalize text-[var(--heading)] font-semibold tracking-[-1px]">Our Latest News &amp; Articles</h2>
                      </div>
                   </div>
 
                   <!-- Button -->
-                  <div class="col-12 col-sm-6">
-                     <div class="text-sm-end">
-                        <a href="blog-grid.html" class="btn btn-primary">View All Blogs <i
-                              class="icon-arrow-right"></i></a>
+                  <div class="col-span-12 sm:col-span-6">
+                     <div class="sm:text-right">
+                        <a href="blog-grid.html" class="button button-primary">View All Blogs <i
+                              class="fa-solid fa-arrow-right"></i></a>
                      </div>
                   </div>
                </div>
@@ -1388,53 +1390,53 @@
             <!-- Divider -->
             <div class="divider-sm"></div>
 
-            <div class="container">
-               <div class="row g-4">
+            <div class="w-full !mx-auto !px-3 max-w-[320px] min-[400px]:max-w-[360px] min-[480px]:max-w-[420px] min-[576px]:max-w-[540px] min-[768px]:max-w-[720px] min-[992px]:max-w-[960px] min-[1200px]:max-w-[1140px] min-[1400px]:max-w-[1320px]">
+               <div class="grid grid-cols-12 gap-[30px]">
                   <!-- Blog Card -->
-                  <div class="col-12 col-md-5 col-xxl-4">
+                  <div class="col-span-12 md:col-span-5 2xl:col-span-4">
                      <!-- Blog Card -->
                      <div class="blog-card style-two fadeInUp" data-delay="0.2">
                         <div class="post-img">
-                           <img src="./assets/26-DJupmxPo.jpg" alt="">
+                           <img src="./assets/images/26-DJupmxPo.jpg" alt="">
                         </div>
                         <!-- Post Body -->
                         <div class="post-body">
-                           <div class="blog-meta d-flex flex-wrap align-items-center gap-2">
+                           <div class="blog-meta flex flex-wrap items-center gap-2">
                               <a href="#">By Admin</a>
                               <div class="dot"></div>
                               <a href="#">26 June 2027</a>
                            </div>
-                           <a class="post-title h4" href="blog-details.html">The Ultimate Guide to Traveling When You
+                           <a class="post-title text-[var(--heading)] font-semibold leading-[1.3] tracking-[-0.5px]" href="blog-details.html">The Ultimate Guide to Traveling When You
                               Have
                               No Money</a>
-                           <div class="d-block mt-3">
-                              <a class="btn btn-link" href="blog-details.html">View Details <i
-                                    class="icon-arrow-right"></i></a>
+                           <div class="block !mt-3">
+                              <a class="button button-link" href="blog-details.html">View Details <i
+                                    class="fa-solid fa-arrow-right"></i></a>
                            </div>
                         </div>
                      </div>
                   </div>
 
-                  <div class="col-12 col-md-7 col-xxl-8">
-                     <div class="d-flex gap-4 flex-column">
+                  <div class="col-span-12 md:col-span-7 2xl:col-span-8">
+                     <div class="flex gap-[30px] flex-col">
                         <!-- Blog Card -->
                         <div class="blog-card fadeInUp" data-delay="0.4">
                            <div class="post-img">
-                              <img src="./assets/27-Dii93tT0.jpg" alt="">
+                              <img src="./assets/images/27-Dii93tT0.jpg" alt="">
                            </div>
                            <!-- Post Body -->
                            <div class="post-body">
-                              <div class="blog-meta d-flex flex-wrap align-items-center gap-2">
+                              <div class="blog-meta flex flex-wrap items-center gap-2">
                                  <a href="#">Knowledge</a>
                                  <div class="dot"></div>
                                  <a href="#">26 June 2027</a>
                               </div>
-                              <a class="post-title h4" href="blog-details.html">The Ultimate Guide to Traveling When You
+                              <a class="post-title text-[var(--heading)] font-semibold leading-[1.3] tracking-[-0.5px]" href="blog-details.html">The Ultimate Guide to Traveling When You
                                  Have
                                  No Money</a>
-                              <div class="d-block mt-4">
-                                 <a class="btn btn-link" href="blog-details.html">View Details <i
-                                       class="icon-arrow-right"></i></a>
+                              <div class="block !mt-4">
+                                 <a class="button button-link" href="blog-details.html">View Details <i
+                                       class="fa-solid fa-arrow-right"></i></a>
                               </div>
                            </div>
                         </div>
@@ -1442,21 +1444,21 @@
                         <!-- Blog Card -->
                         <div class="blog-card fadeInUp" data-delay="0.6">
                            <div class="post-img">
-                              <img src="./assets/28-C77NRclh.jpg" alt="">
+                              <img src="./assets/images/28-C77NRclh.jpg" alt="">
                            </div>
                            <!-- Post Body -->
                            <div class="post-body">
-                              <div class="blog-meta d-flex flex-wrap align-items-center gap-2">
+                              <div class="blog-meta flex flex-wrap items-center gap-2">
                                  <a href="#">Knowledge</a>
                                  <div class="dot"></div>
                                  <a href="#">26 June 2027</a>
                               </div>
-                              <a class="post-title h4" href="blog-details.html">The Ultimate Guide to Traveling When You
+                              <a class="post-title text-[var(--heading)] font-semibold leading-[1.3] tracking-[-0.5px]" href="blog-details.html">The Ultimate Guide to Traveling When You
                                  Have
                                  No Money</a>
-                              <div class="d-block mt-4">
-                                 <a class="btn btn-link" href="blog-details.html">View Details <i
-                                       class="icon-arrow-right"></i></a>
+                              <div class="block !mt-4">
+                                 <a class="button button-link" href="blog-details.html">View Details <i
+                                       class="fa-solid fa-arrow-right"></i></a>
                               </div>
                            </div>
                         </div>
@@ -1471,38 +1473,38 @@
          </section>
 
          <!-- ====== CTA Section ====== -->
-         <section class="cta-wrapper bg-img jarallax" style="background-image: url(./assets/shape5-CM64byZ-.png)">
+         <section class="cta-wrapper bg-img jarallax" style="background-image: url(./assets/images/shape5-CM64byZ-.png)">
             <!-- Airplane -->
             <img class="airplane-img" data-speed="0.8" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAO8AAACCCAMAAACZxG8PAAAABGdBTUEAALGPC/xhBQAAAAFzUkdCAK7OHOkAAAAJcEhZcwAACxMAAAsTAQCanBgAAAL3UExURUdwTP///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////+FO9UIAAAD8dFJOUwAEAwwQBwYBAgUJCggLDRIZGg4k/igmJQ8gFBEeFzkYK4A2LlDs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" alt="">
 
             <!-- Divider -->
             <div class="divider"></div>
 
-            <div class="container">
-               <div class="row g-5 align-items-end">
-                  <div class="col-12 col-lg-6">
+            <div class="w-full !mx-auto !px-3 max-w-[320px] min-[400px]:max-w-[360px] min-[480px]:max-w-[420px] min-[576px]:max-w-[540px] min-[768px]:max-w-[720px] min-[992px]:max-w-[960px] min-[1200px]:max-w-[1140px] min-[1400px]:max-w-[1320px]">
+               <div class="grid grid-cols-12 gap-12 items-end">
+                  <div class="col-span-12 lg:col-span-6">
                      <div class="section-heading">
                         <span class="sub-title text-white fadeInUp" data-delay="0.2">Download Our App</span>
-                        <h2 class="mb-4 text-white fadeInUp" data-delay="0.4">Download
+                        <h2 class="!mb-4 text-white fadeInUp text-[clamp(30px,4vw,50px)] leading-[1.2] capitalize font-semibold tracking-[-1px]" data-delay="0.4">Download
                            Mobile App to Explore Tourly</h2>
-                        <p class="mb-5 text-white fadeInUp" data-delay="0.6">It is a long
+                        <p class="!mb-12 text-white fadeInUp" data-delay="0.6">It is a long
                            established fact that a reader will be distracted readable
                            content of a page when looking at layout the point.</p>
                      </div>
                      <!-- Download App -->
-                     <div class="d-flex flex-wrap gap-4">
+                     <div class="flex flex-wrap gap-[30px]">
                         <a href="#" class="download-btn active fadeInUp" data-delay="0.8">
-                           <i class="ti ti-brand-apple-filled"></i>
+                           <i class="fa-brands fa-apple"></i>
                            <div>
                               <span>Get it on</span>
-                              <p class="mb-0">App Store</p>
+                              <p class="!mb-0">App Store</p>
                            </div>
                         </a>
                         <a href="#" class="download-btn fadeInUp" data-delay="1">
-                           <i class="ti ti-brand-google-play"></i>
+                           <i class="fa-brands fa-google-play"></i>
                            <div>
                               <span>Get it on</span>
-                              <p class="mb-0">Google play</p>
+                              <p class="!mb-0">Google play</p>
                            </div>
                         </a>
                      </div>
@@ -1511,9 +1513,9 @@
                      <div class="divider"></div>
                   </div>
 
-                  <div class="col-12 col-lg-6">
+                  <div class="col-span-12 lg:col-span-6">
                      <div class="cta-img fadeInUp" data-delay="1.2">
-                        <img src="./assets/29-BD13Fd9F.png" alt="">
+                        <img src="./assets/images/29-BD13Fd9F.png" alt="">
                      </div>
                   </div>
                </div>
@@ -1525,56 +1527,56 @@
             <!-- Divider -->
             <div class="divider"></div>
 
-            <div class="container">
+            <div class="w-full !mx-auto !px-3 max-w-[320px] min-[400px]:max-w-[360px] min-[480px]:max-w-[420px] min-[576px]:max-w-[540px] min-[768px]:max-w-[720px] min-[992px]:max-w-[960px] min-[1200px]:max-w-[1140px] min-[1400px]:max-w-[1320px]">
                <div class="section-title"><span>Follow Instagram</span></div>
             </div>
 
             <!-- Divider -->
             <div class="divider-sm"></div>
 
-            <div class="container">
-               <div class="row g-4">
+            <div class="w-full !mx-auto !px-3 max-w-[320px] min-[400px]:max-w-[360px] min-[480px]:max-w-[420px] min-[576px]:max-w-[540px] min-[768px]:max-w-[720px] min-[992px]:max-w-[960px] min-[1200px]:max-w-[1140px] min-[1400px]:max-w-[1320px]">
+               <div class="grid grid-cols-12 gap-[30px]">
 
                   <!-- Follow Instagram Card -->
-                  <div class="col-6 col-sm-4 col-md-3">
+                  <div class="col-span-6 sm:col-span-4 md:col-span-3">
                      <div class="follow-instagram-card">
-                        <img src="./assets/30-DT8xzuM4.jpg" alt="">
+                        <img src="./assets/images/30-DT8xzuM4.jpg" alt="">
                         <!-- Instagram Button -->
                         <a href="#" class="instagram-btn">
-                           <i class="ti ti-brand-instagram"></i>
+                           <i class="fa-brands fa-instagram"></i>
                         </a>
                      </div>
                   </div>
 
                   <!-- Follow Instagram Card -->
-                  <div class="col-6 col-sm-4 col-md-3">
+                  <div class="col-span-6 sm:col-span-4 md:col-span-3">
                      <div class="follow-instagram-card">
-                        <img src="./assets/31-D9J9EuaO.jpg" alt="">
+                        <img src="./assets/images/31-D9J9EuaO.jpg" alt="">
                         <!-- Instagram Button -->
                         <a href="#" class="instagram-btn">
-                           <i class="ti ti-brand-instagram"></i>
+                           <i class="fa-brands fa-instagram"></i>
                         </a>
                      </div>
                   </div>
 
                   <!-- Follow Instagram Card -->
-                  <div class="col-6 col-sm-4 col-md-3">
+                  <div class="col-span-6 sm:col-span-4 md:col-span-3">
                      <div class="follow-instagram-card">
-                        <img src="./assets/32-9UsYD5oL.jpg" alt="">
+                        <img src="./assets/images/32-9UsYD5oL.jpg" alt="">
                         <!-- Instagram Button -->
                         <a href="#" class="instagram-btn">
-                           <i class="ti ti-brand-instagram"></i>
+                           <i class="fa-brands fa-instagram"></i>
                         </a>
                      </div>
                   </div>
 
                   <!-- Follow Instagram Card -->
-                  <div class="col-6 col-sm-4 col-md-3">
+                  <div class="col-span-6 sm:col-span-4 md:col-span-3">
                      <div class="follow-instagram-card">
-                        <img src="./assets/33-UYB5R0QM.jpg" alt="">
+                        <img src="./assets/images/33-UYB5R0QM.jpg" alt="">
                         <!-- Instagram Button -->
                         <a href="#" class="instagram-btn">
-                           <i class="ti ti-brand-instagram"></i>
+                           <i class="fa-brands fa-instagram"></i>
                         </a>
                      </div>
                   </div>
@@ -1587,17 +1589,17 @@
          </div>
 
          <!-- ====== Footer Section ====== -->
-         <footer class="footer-wrapper jarallax" style="background-image: url('./assets/35-B38zjYm6.jpg');">
+         <footer class="footer-wrapper jarallax" style="background-image: url('./assets/images/35-B38zjYm6.jpg');">
             <!-- Plane Image -->
             <img class="plane-img" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQEAAAHICAMAAAB51a+zAAAABGdBTUEAALGPC/xhBQAAAAFzUkdCAK7OHOkAAAAJcEhZcwAACxMAAAsTAQCanBgAAAB7UExURUdwTP///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////y5kv0UAAAApdFJOUwATFwwBCQYZAxYOCw8UCBAFEQIEDTAHJS4cGioSHiMKHSwhJx8oJiQpW995rwAADKtJREFUGBntwYlC29iWBdB9x33O1SwbMlTVq3pTd///F7ZNioQQMAZkSfhoLZwlwra49wLL9p6sYFdSHtSwKjveURiVeU9gU+a9BJsy79U4R49rk3lPcYY//Q5Xpud3ghcVssKVEX6X8JJCcsCVEX5X4yWOpMeVEX6neInjgeC6CH8QvMDxIOG6CH9IeIHjQY3rIvyh4AWOB4rrIvxB8QLHI8FVET5QdS7hBMejhKsifETwvIZHBVdF+EjE85RHDa6K8GcBJyjvRDwn5qrrXMFRTnfaLFg14U9qnKK8c4snVYPyjsdRw3uCgzaEULpS5Yh1ET404CTlnYIHYi7DgCNP6lBSKxFHbQjdNzhyvLfDqvR8qOAk5R2HO7Ht/B9fPUnFkfQRz5N0VIVhEKxJVj6kOEn5TQQge//Xvz/ffKGrMl5v6AQrEAsfiTjF85uM7Ej+383nP1LEW4yebCrBwkT5WMIp/Nvw1xcefPlPwVtJUpKuxaJ6/qLgFN7547ebm//lUcB75NqTusOSGj7W4ITMgz9+u7n5/OkrDwLeKzneYkmZv4h4Rtx7kn/8++bm86evPKowAcGyCh+7xZOy49H/3Nx8/vSVRz5jMjJ0GcsYlY8MSfCL2PGbf/zz01fe8YLp9DxwSbAE4S92eKTy/FUXMR1JjqQmLIG/yPiJOJJf/vkbH1HBpNqBdBHz42MOP6k8yX99vvkvH/MJ0xKlYH58RAUP9I4H/7q5+cQn7DExwQL4SIMfYuHRXzc3n/ikRvDx8bGIe1l59I+bm098hu4wuYh58bFbfBMLj778dvP5H3xI+VCFiSVWmFPmYwV3Ws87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" alt="">
 
             <!-- Tree Image -->
-            <img class="tree-img" data-speed="0.8" src="./assets/tree-BVuJHk8J.png" alt="">
+            <img class="tree-img" data-speed="0.8" src="./assets/images/tree-BVuJHk8J.png" alt="">
 
             <!-- Divider -->
             <div class="divider"></div>
 
-            <div class="container">
+            <div class="w-full !mx-auto !px-3 max-w-[320px] min-[400px]:max-w-[360px] min-[480px]:max-w-[420px] min-[576px]:max-w-[540px] min-[768px]:max-w-[720px] min-[992px]:max-w-[960px] min-[1200px]:max-w-[1140px] min-[1400px]:max-w-[1320px]">
                <div class="footer-top-content">
                   <!-- Single Item -->
                   <div class="ft-item">
@@ -1609,12 +1611,12 @@
                         </svg>
                      </div>
                      <div>
-                        <div class="text-white h4">Location</div>
-                        <p class="mb-0 text-white">66 Brooklyn golden <br> street line NY, USA</p>
+                        <div class="text-white font-semibold leading-[1.3] tracking-[-0.5px]">Location</div>
+                        <p class="!mb-0 text-white">66 Brooklyn golden <br> street line NY, USA</p>
                      </div>
                   </div>
 
-                  <div class="vr-line d-none d-md-block"></div>
+                  <div class="vr-line hidden md:block"></div>
 
                   <!-- Single Item -->
                   <div class="ft-item">
@@ -1626,12 +1628,12 @@
                         </svg>
                      </div>
                      <div>
-                        <div class="text-white h4">Phone</div>
-                        <p class="mb-0 text-white">+869-878-08-68 <br>+869-878-08-68</p>
+                        <div class="text-white font-semibold leading-[1.3] tracking-[-0.5px]">Phone</div>
+                        <p class="!mb-0 text-white">+869-878-08-68 <br>+869-878-08-68</p>
                      </div>
                   </div>
 
-                  <div class="vr-line d-none d-lg-block"></div>
+                  <div class="vr-line hidden lg:block"></div>
 
                   <!-- Single Item -->
                   <div class="ft-item">
@@ -1643,8 +1645,8 @@
                         </svg>
                      </div>
                      <div>
-                        <div class="text-white h4">Mail Us</div>
-                        <p class="mb-0 text-white">shree-tour-travels <br>shree-tour-travels</p>
+                        <div class="text-white font-semibold leading-[1.3] tracking-[-0.5px]">Mail Us</div>
+                        <p class="!mb-0 text-white">shree-tour-travels <br>shree-tour-travels</p>
                      </div>
                   </div>
                </div>
@@ -1653,47 +1655,47 @@
             <!-- Divider -->
             <div class="divider"></div>
 
-            <div class="container">
-               <div class="border-top"></div>
+            <div class="w-full !mx-auto !px-3 max-w-[320px] min-[400px]:max-w-[360px] min-[480px]:max-w-[420px] min-[576px]:max-w-[540px] min-[768px]:max-w-[720px] min-[992px]:max-w-[960px] min-[1200px]:max-w-[1140px] min-[1400px]:max-w-[1320px]">
+               <div class="border-t"></div>
             </div>
 
             <!-- Divider -->
             <div class="divider"></div>
 
-            <div class="container">
-               <div class="row g-5">
+            <div class="w-full !mx-auto !px-3 max-w-[320px] min-[400px]:max-w-[360px] min-[480px]:max-w-[420px] min-[576px]:max-w-[540px] min-[768px]:max-w-[720px] min-[992px]:max-w-[960px] min-[1200px]:max-w-[1140px] min-[1400px]:max-w-[1320px]">
+               <div class="grid grid-cols-12 gap-12">
                   <!-- Footer Card -->
-                  <div class="col-12 col-sm-6 col-lg-4">
-                     <div class="footer-card pe-lg-5">
+                  <div class="col-span-12 sm:col-span-6 lg:col-span-4">
+                     <div class="footer-card lg:!pe-12">
                         <a href="#" class="footer-logo">
                            <img src="data:image/png;base64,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" alt="">
                         </a>
-                        <p class="mb-0 text-white">Targeting consultation Death yet way ndulgence off under folly death
+                        <p class="!mb-0 text-white">Targeting consultation Death yet way ndulgence off under folly death
                            wrote
                            cause her yet way yet wayspite.</p>
 
                         <!-- Social Nav -->
                         <div class="social-nav">
                            <a href="#">
-                              <i class="ti ti-brand-facebook"></i>
+                              <i class="fa-brands fa-facebook-f"></i>
                            </a>
                            <a href="#">
-                              <i class="ti ti-brand-x"></i>
+                              <i class="fa-brands fa-x-twitter"></i>
                            </a>
                            <a href="#">
-                              <i class="ti ti-brand-linkedin"></i>
+                              <i class="fa-brands fa-linkedin-in"></i>
                            </a>
                            <a href="#">
-                              <i class="ti ti-brand-instagram"></i>
+                              <i class="fa-brands fa-instagram"></i>
                            </a>
                         </div>
                      </div>
                   </div>
 
                   <!-- Footer Card -->
-                  <div class="col-12 col-sm-6 col-lg">
+                  <div class="col-span-12 sm:col-span-6 lg:col-span-4">
                      <div class="footer-card">
-                        <div class="mb-5 h5 card-title text-white">Quick Links</div>
+                        <div class="!mb-12 card-title text-white font-semibold leading-[1.3] tracking-[-0.5px]">Quick Links</div>
 
                         <!-- Footer Nav -->
                         <ul class="footer-nav">
@@ -1707,9 +1709,9 @@
                   </div>
 
                   <!-- Footer Card -->
-                  <div class="col-12 col-sm-6 col-lg">
+                  <div class="col-span-12 sm:col-span-6 lg:col-span-4">
                      <div class="footer-card">
-                        <div class="mb-5 h5 card-title text-white">Services</div>
+                        <div class="!mb-12 card-title text-white font-semibold leading-[1.3] tracking-[-0.5px]">Services</div>
 
                         <!-- Footer Nav -->
                         <ul class="footer-nav">
@@ -1723,12 +1725,12 @@
                   </div>
 
                   <!-- Footer Card -->
-                  <div class="col-12 col-sm-6 col-lg">
+                  <div class="col-span-12 sm:col-span-6 lg:col-span-4">
                      <div class="footer-card">
-                        <div class="mb-5 h5 card-title text-white">Gallery Post</div>
+                        <div class="!mb-12 card-title text-white font-semibold leading-[1.3] tracking-[-0.5px]">Gallery Post</div>
 
                         <!-- Footer Nav -->
-                        <ul class="gallery-post list-unstyled">
+                        <ul class="gallery-post list-none">
                            <li><a href="#"><img src="data:image/jpeg;base64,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" alt=""></a></li>
                            <li><a href="#"><img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAQEBAQEBAQEBAQGBgUGBggHBwcHCAwJCQkJCQwTDA4MDA4MExEUEA8QFBEeFxUVFx4iHRsdIiolJSo0MjRERFwBBAQEBAQEBAQEBAYGBQYGCAcHBwcIDAkJCQkJDBMMDgwMDgwTERQQDxAUER4XFRUXHiIdGx0iKiUlKjQyNEREXP/CABEIAFAAZAMBIgACEQEDEQH/xAAcAAACAwEBAQEAAAAAAAAAAAAFBgMEBwIIAAH/2gAIAQEAAAAAo6OQv3qJCSnwC/fN/oCwRudc9fsXVWCrgM7lelKwCB46OzWUoNxYq6MA+nGQ0qOwYT6VQb6bjOwrB/NdUGaLG2JbJndwQq7Jl+nreFaSNVtEr8XtfXPNh9kRStsGctG1wqpUvhen5b9oD2Ny1mGAAzheakd/Fa3Bmprz05BLcf8A/8QAGwEAAwEBAAMAAAAAAAAAAAAAAgMEBgUAAQf/2gAIAQIQAAAA7yfBJiEvtuNF/wAx180rAdh9zluRZ2Y/ZSVNA//EABsBAAIDAQEBAAAAAAAAAAAAAAMFAQQGBwAC/9oACAEDEAAAAMTamfiswmqpVjYJuyYLzchcr3fmmrfKloCGu0wwD//EACUQAAIDAQACAgICAwEAAAAAAAIDAQQFBhESABMHIRQVIjFBM//aAAgBAQABDADi+Hq4OdWmKgFfq1pUXln+Pwaw2GTCjGPlYLKP/SBMXJk5Ap9QJ6H+4x7DELtrUtXtH+Y3xZBk4RmCvKBk/SH7ssbC5Jq5mRI1mRiI+zkUnVXIsJQ8uu/Ejy2Wu56AXSTMD6jHwCFxn6s8yv2H/kT8BhxMezC+exEcsN0+xeGFEk39xXT4nxMT8+tfjxK/1FdQzEiMjJGyRkSKfU4H9eseIZMTPmSnzJsDwItnxpautUZWsp0gIJ6OwgfNYzKc0Nq6xSjqvj4zP3HAxQZ94jp4PRywUtyLfq7jN8YMq9Rr/k8v0NVQlZQ+vNoN1fvJ/bJO2NGGAua9mEt6TUVJiKbxQvrNqZ9SsNV8npNV7C9TsVRjZ3I8+91hfDxtOuQvp2YFbm2KDQS6yprsnqH5ucaM/Yg2o3N+yKvXo6CBvaPSA6aM9bW/j6Fm4r3mz0CnwGjDpL6rS2F/JZ/o0R5IbMrJ005EHOha3WHEIpBtG2gXU7qHfGB/vyMfCGfP/PgwiLDAeIrm3xdrruonTprasU4+HRq1EHzLSb21wyXTRURXrVK9pVfmK2VCJNu/TN2LqwAF68a0q/SUAsLMfm1cVn51q3ZtmqOW6zZ1dNlSXS2vpQl2dfrMsQoOaytGpsV1NKIBld8vlBhItIf38xZxwCxq29KaUs0cKoorXOazGhHcwWHrpdMmDdPLGgVharDdDhupooHSo3aNafk33/lKxoZlCG/w45rN4PHmzsJr3bfXVY63mKl7P+tfzl+Vv1NjGyxsPUXUcnz30i56pith4Vaff6dtgqJxso5uLYamzZGzmZvmpo57Tey/Ze1ss9zXgWlTzLbdsfDNO99waCK9kWHWfATXBFhq5ytGuj2lEk63h9K7n7+gWUdVIdBf0tzB1JeZvFVunic7zxVIldfNs5Biy4L/AL9PRs0aGdpZejZebhv2IuXNMYCR5npbq99OnbfLxt9XRs2rTABwQSZqakLseojkaNapZvvQv7Rs1cbJG1Rw5J9unUcmazxMJnnYNxVyO0ry3NhelprrUihNC2/Pq3qj0C0duvXbj85UWcSeOd1CwseR89Tp25e0Tu/5JHObblFyI+hVarWixVQmAC8QQ+fUlRFtBW1ATknA9RNio+smHhK+KIf7qEl5kZrUFmtbZtSP4/x6pb9SYTHp+SdJ+B17VHVIlbOpZ1yWsgNQ9ljWqHJcfqqhovxe2F7amcGUH3duoh37CWev2E8q33MrHHnMpse6qlTVk95Qohh+TFwufvZ+1SX6WBHQ/ImUa7NCwbVxH4t4yMxf95sqiLGuc2eq2fpXH8X8f4ein33wqG9P5cx6Ghm5upZixTe/l1IsVbbDIh0nHZzbat9i5sYddp9DkJWMkX5Aqs/vEvzwaa6lB72hTvZ1ibGy7RG6nxAiC+j1qawTUvGMf//EAC4QAAICAgEDAwMDAwUAAAAAAAECAxEAIRIEMUETIlEyYXEQFIEjQpIkM1Jyof/aAAgBAQANPwBkVp52FvzPdVvsozwRvK7kaz6RsZ2Cqe+ePvkYrR84fHHGrsPOHtyFjCfKg5NfJJIVdCD4ojJUEnpbqNyTarfjB8HFNEA3xPes/H6DtsYNHP5/QGxsnPgZ+AcrRqqwfbCKLxG+JBvY+MkkWWRjzXwB9heOpp4Q8sYYaonCDT/t5SDfbxo5tTKUbdGr91HYxlKqpVEI/knL2eUKfgktJgYBK6uAAjVn/cIsYszEmOccmQihZ5G8KkKeRBVq7kht4hJAeOVyw1QsFsCl/fHasTsbZhngoUAr+CckNgSBthTxPZDhZvWSAhPSU+T6lEn+Bj8WUTKACSKoOQ4FY+rM0JNjxyEOSxBknmdVjsG6DgbOL3KPKy/5EAYLpP7iBn/bjgG2pmAyJeTtoBRjfSqyAu3zSj4z7G/0ihd1RSCSpJ5e1CD7jnUujyxItBa0aa9WBkUKRMT1TIkjKKLUqjOk9T/SiYOwZ/cSQ5snWTFZ5WcUFPccRg6ZzqztReSc1UG1vmpC/wAE4iBRKBzdT9KhQcn6eQs0qBKUnwwAGTwvEXauIDirJNds6eRpY5wu2L6K/flWFq4tqifz+g/plRTEhmVh3+k2u68ZL1pTqWZSGXkOTGPQ76AzoumWSNxdKyMKCg51VWGCszufcSykjWArM4CBGUyXYUrXas6aeOReosqRth6Z497C3nWTKonmjsdOvEkemXLHdGjnqP6fGJBHYXajiASxHzedQIpZYZlZeIDX6iDHaRSHAdYyrFeQbuLFHOk6iZWSZQPSAAMZRt8qPjWPUfT9XKgEjnjzca+RZGKSeQC7H+LYjtYLH6waIAxZlHTqRbvMXsqijsiLeMqo6xksY73/AOgZxEcwVz/VLv2IB7UQDnVRPZG+IU0SfuvLOrtjz48bGvbVC6GJGeoBRQsIaNwTxoDYXHm/cFLLgEAXYa++OgjlnD2UBAPGPnYKKN7GRRzOhcgSIWW2jcIWU9xiSJat/iprz2zpVab+odIhIVgn/AEHxhlbUcgQEk3dNjOsiqEpWA+BnV80WNWIIEopkZTrickEU7MXV3SOMW4fjQG8LEheVsOJsWBsbGdHLJDGr12mI5+2jzWryOV1hU6o3YO60SceJo40e6T1oyjyfckDOoiZlYPbRBPJHw94klit3u/pPfJ1Mc0Uz74XYJJ8sbx4ArOHKkHloiu5FX2OK4M3Vl/VuIG/Y1AAUMKg00qlh+T5xNxzIx4KO/0m6J+xx4bHp6I2QQcm6eZCo8+284ycY+ftDHxsayGOSYh6YE1x3f5yfpo5lIkIsEkdzfYg4KYpZNgi1JOvBzooV5hhRVJiWB/FnJnSPn63G3PnanHh6eguxdDQq8m6ybZAIAWjr88sl6f1rIbZIPsHgNhXl6hjNiztSVO+JwJTwM5A5DXbypxemccQd2psUPg3nULwhjbvEh8t9znTOO3ZapCf5OPGYYo4WSyDTFjyI1nTTmA+pECzLKvKvvRXE6TpJP27J7pgIVYC7FchksTxSJ/dHH3oeBidfEDXwHFn8ZJDQZLOwx1igNAUB4vdWjgea8jfzijlEeYA1r2la7Ves20lAFTIxJJWxoZ//8QALREAAgEDAwIDBwUAAAAAAAAAAQIDAAQRBRIhEzEiQcEGFFFhgZGhUmJxsdH/2gAIAQIBAT8AG7b0wAqY8hTI5GBgio42XGSMAfCjBGc8HNdFAVKjt3z3qTx+VG3UnOPzj0q1DSQRSvcTknndymT8xTS3UadaTKR/qcP/AJVvHNeIJku4whGchH9SKhsDIu8XgkHyBH9mjaQrG0jXICL3bPA/NW0Ntdoz29zvCnByCCK93TzRftVpqljPMo6kizMNqoAAAf3EAiktRqdr0pCxjQjadxYAgY7Vc6hDoGnywiBzCrhZHzk4k4LAegrRdbS8stQa0VmiV9iSMCpY4G7wnkYpNXt7OzuopoTMp2k8gjB4q11aSwgd0gEm5chux7cZHwFSe10KyOIrRpEBIVw4G4fHBohF2XEUZys4dSueQCOPrmtO6i+8LkDx7h9RXtXddYnf4FcKTg9ivABrQLpoUuogcIS7blOQAygAn7Uhe53xDHzOcgjNR7DahSSoMZX8UIVIBAOKsrULeohUlwDgEcCry6JuN1vKw2AK2Dw1COG6AivVMkbd857/AEoC1tooIbRAI0JJX+e4pLa3tLhWiAXchzkn1qWWNn6akBiCc8HIpbOUgeI/civ/xAArEQACAQMDAgUDBQAAAAAAAAABAgMABBEFEiEGMRMiQVFhgaHBFBUykfD/2gAIAQMBAT8AYIZBcOzvLnJyaSWMHcchvjtUsqODhSCSPXFLdTDAO0DFG5kZXVyBkHbtGQKtwYj/ACzjsT6Z9RQ1KZQFyePdQfvmpfB8aSGKO3LKASuQxCmkewlnNrABPOpKmOJ4hyO+PNnir/VItNm/SSaTIZc42tNFnJ7DyhqvdentpRBLpKW77QwV5A3H0Wk1rUZJ44I9ODzSHyRqpyQfYFa1K71LSpY4NS0wQu6BlKyKwYfBAI4r9wn9JWA+SD+KXRby3iEqxIYhyxbJ8uONvNTXEvT2qLdpIpll3Fk8JE3qxycsBUOgX3VGt2+rTahEpI3xx7MACI7gmQfvXUHTbPq2jT3EgQJzNGuCMAkpzx3NX+gXl/q2m3treC2aPcuQp3gjJ49wexrVunRrNxbiW8aFY5BlMArgkbip75IqHoy+eKNpLmONyoJQgkqfatz3MEMInQq9qM5IGCQefpitZaB3tS2T5Nh+QDn810ZYpbQtbKDK0eTuYdw5zWu2UTeBIyjcTGoUgAnaxJA/unRICkjEkZ44wQauN63DvgMFYNRd81JcTwWbwiYiBiCQKsLVJEkSaJWz5hkAkUk81pMXsWCSDjHGPvV5LeTTGa7OZWwQwPt2PFPcT3KBZGLYbsBT+IkZ3FguOAa5/wAa/9k=" alt=""></a></li>
                            <li><a href="#"><img src="data:image/jpeg;base64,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" alt=""></a></li>
@@ -1744,22 +1746,22 @@
             <!-- Divider -->
             <div class="divider"></div>
 
-            <div class="container">
-               <div class="border-top"></div>
+            <div class="w-full !mx-auto !px-3 max-w-[320px] min-[400px]:max-w-[360px] min-[480px]:max-w-[420px] min-[576px]:max-w-[540px] min-[768px]:max-w-[720px] min-[992px]:max-w-[960px] min-[1200px]:max-w-[1140px] min-[1400px]:max-w-[1320px]">
+               <div class="border-t"></div>
             </div>
 
             <!-- Copyright -->
             <div class="copyright-wrapper">
-               <div class="container">
-                  <div class="row align-items-center">
+               <div class="w-full !mx-auto !px-3 max-w-[320px] min-[400px]:max-w-[360px] min-[480px]:max-w-[420px] min-[576px]:max-w-[540px] min-[768px]:max-w-[720px] min-[992px]:max-w-[960px] min-[1200px]:max-w-[1140px] min-[1400px]:max-w-[1320px]">
+                  <div class="grid grid-cols-12 items-center">
                      <!-- Copyright -->
-                     <div class="col-12 col-md-6">
-                        <p class="mb-3 mb-md-0 copyright">Copyright Â© <span id="year"></span> <a href="#">Nano Theme</a>
+                     <div class="col-span-12 md:col-span-6">
+                        <p class="!mb-3 md:!mb-0 copyright">Copyright © <span id="year"></span> <a href="#">Nano Theme</a>
                            All rights reserved.</p>
                      </div>
 
                      <!-- Footer Bottom Nav -->
-                     <div class="col-12 col-md-6">
+                     <div class="col-span-12 md:col-span-6">
                         <div class="footer-bottom-nav">
                            <a href="#">Privacy Policy</a>
                            <a href="#">Terms of Service</a>
@@ -1774,20 +1776,21 @@
    </div>
 
    <!-- ====== Cookie Alert ====== -->
-   <div class="cookiealert bg-primary shadow-lg show">
-      <div class="text-white h4"><i class="ti ti-cookie"></i> Cookie Alert</div>
-      <p class="mb-4 text-white">We use cookies for the best experience on our website, for social media features and to
+   <div class="cookiealert bg-primary shadow-[0_1rem_3rem_#2f5bea2d] show">
+      <div class="text-white font-semibold leading-[1.3] tracking-[-0.5px]"><i class="fa-solid fa-cookie-bite"></i> Cookie Alert</div>
+      <p class="!mb-4 text-white">We use cookies for the best experience on our website, for social media features and to
          anal
          traffic. accepting you agree to our use of cookies. Read <a href="#" target="_blank"> Cookies Policy.</a></p>
-      <button class="btn btn-dark btn-sm acceptcookies" type="button" aria-label="Close">Accept</button>
+      <button class="button button-dark button-sm acceptcookies" type="button" aria-label="Close">Accept</button>
    </div>
 
    <!-- ====== Scroll To Top ====== -->
    <button id="scrollTopButton" class="tourly-scrolltop scrolltop-hide">
-      <i class="icon-arrow-up"></i>
+      <i class="fa-solid fa-arrow-up"></i>
    </button>
 
    <!-- ====== Main JS ====== -->
+   <script src="./assets/js/ui.js" defer></script>
 </body>
 
 </html>
